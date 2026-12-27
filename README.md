@@ -1,8 +1,5 @@
 # Kiran Academy - Java Class Tasks (4, 5, 6)
 
-Java 17 practice programs from my Kiran Academy class notes. Plain classes,
-private fields, getters/setters, accept/show methods, constructors.
-
 ## Folders and files
 
 | Task | Folder | Files |
