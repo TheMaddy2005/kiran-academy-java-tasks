@@ -1,4 +1,4 @@
-# Kiran Academy - Java Class Tasks (4 to 42)
+# Kiran Academy - Java Class Tasks (4 to 48)
 
 ## Packages and files
 
@@ -43,6 +43,12 @@
 | 40. 18-12 session, Task 1: class `Metal` and its subclass `Gold` | `task40` | `Metal.java`, `Gold.java`, `MetalMain.java` |
 | 41. 21-12 session, Task 1: class `Fuel` with the subclasses `Petrol` and `Diesel` | `task41` | `Fuel.java`, `Petrol.java`, `Diesel.java`, `FuelMain.java` |
 | 42. 21-12 session, Task 2: `Vehicle` with `Car`, `Bike`, `Truck`, `AutoRikshaw` and their electric subclasses | `task42` | `Vehicle.java`, `Car.java`, `Bike.java`, `Truck.java`, `AutoRikshaw.java`, `ElectricCar.java`, `ElectricBike.java`, `ElectricAutoRikshaw.java`, `VehicleMain.java` |
+| 43. 22-12 session, Task 1: class `Login` and class `Employee` that has a `Login` | `task43` | `Login.java`, `Employee.java`, `Task43Main.java` |
+| 44. 22-12 session, Task 2: class `Lift` and class `Building` that has a `Lift` | `task44` | `Lift.java`, `Building.java`, `Task44Main.java` |
+| 45. 22-12 session, Task 3: class `Laptop` and class `Employee` that has a `Laptop` | `task45` | `Laptop.java`, `Employee.java`, `Task45Main.java` |
+| 46. 22-12 session, Task 4: class `Phone` with `CellPhone`, `SmartPhone` and `LandLinePhone` | `task46` | `Phone.java`, `CellPhone.java`, `SmartPhone.java`, `LandLinePhone.java`, `Task46Main.java` |
+| 47. 23-12 session, Task 1: class `Phone` and class `Employee` that has a `Phone`, using `this` | `task47` | `Phone.java`, `Employee.java`, `Task47Main.java` |
+| 48. 23-12 session, Task 2: `Fuel` (`Petrol`, `Diesel`, `CNG`) and `Vehicle` (`Car`, `Bike`, `Truck`, `AutoRikshaw`) that has a `Fuel` and a `Tyre` | `task48` | `Fuel.java`, `Petrol.java`, `Diesel.java`, `CNG.java`, `Tyre.java`, `Vehicle.java`, `Car.java`, `Bike.java`, `Truck.java`, `AutoRikshaw.java`, `Task48Main.java` |
 
 Each task is its own package. The domain classes hold the fields, the
 constructors, the getters and setters, the validation, the array and String
@@ -95,6 +101,12 @@ javac task39/*.java && java task39.Task39Main
 javac task40/*.java && java task40.MetalMain
 javac task41/*.java && java task41.FuelMain
 javac task42/*.java && java task42.VehicleMain
+javac task43/*.java && java task43.Task43Main
+javac task44/*.java && java task44.Task44Main
+javac task45/*.java && java task45.Task45Main
+javac task46/*.java && java task46.Task46Main
+javac task47/*.java && java task47.Task47Main
+javac task48/*.java && java task48.Task48Main
 ```
 
 Almost every main asks for input, so type the values and press Enter.
@@ -1252,4 +1264,220 @@ Price          : 320000.0
 Seating capacity: 3
 Battery kWh    : 7.4
 Range in km    : 130.0
+```
+
+### Task 43 (22-12 session, Task 1) - `java task43.Task43Main` (input typed: 100 / Rohit Sharma / Testing / rohit / Test@123 / 2026-12-26)
+
+```
+Employee 1: created with the non-parameterized constructor, which creates its own Login
+Enter employee id: Enter employee name: Enter department: Enter login user name: Enter login password: Enter last login date:
+Employee 1 details:
+Employee id   : 100
+Employee name : Rohit Sharma
+Department    : Testing
+Employee has a login:
+Login user name : rohit
+Login password  : Test@123
+Last login date : 2026-12-26
+toString()    : Employee[id=100, name=Rohit Sharma, department=Testing, Login[userName=rohit, password=Test@123, lastLoginDate=2026-12-26]]
+
+Employee 2: created with the parameterized constructor and a Login passed in
+Employee 2 details:
+Employee id   : 101
+Employee name : Mandakini Manjal
+Department    : Development
+Employee has a login:
+Login user name : mandakini
+Login password  : Java@123
+Last login date : 2026-12-27
+toString()    : Employee[id=101, name=Mandakini Manjal, department=Development, Login[userName=mandakini, password=Java@123, lastLoginDate=2026-12-27]]
+```
+
+### Task 44 (22-12 session, Task 2) - `java task44.Task44Main` (input typed: Sunrise Apartments / 5 / 1 / 6 / 2)
+
+```
+Building 1: created with the non-parameterized constructor, which creates its own Lift
+Enter building name: Enter number of floors: Enter lift number: Enter capacity in persons: Enter current floor:
+Building 1 details:
+Building name    : Sunrise Apartments
+Number of floors : 5
+Building has a lift:
+Lift number       : 1
+Capacity in persons: 6
+Current floor     : 2
+toString()       : Building[name=Sunrise Apartments, numberOfFloors=5, Lift[number=1, capacityInPersons=6, currentFloor=2]]
+
+Building 2: created with the parameterized constructor and a Lift passed in
+Building 2 details:
+Building name    : Kiran Arcade
+Number of floors : 7
+Building has a lift:
+Lift number       : 2
+Capacity in persons: 8
+Current floor     : 4
+toString()       : Building[name=Kiran Arcade, numberOfFloors=7, Lift[number=2, capacityInPersons=8, currentFloor=4]]
+```
+
+### Task 45 (22-12 session, Task 3) - `java task45.Task45Main` (input typed: 101 / Rohit Sharma / HP / 8 / 45000)
+
+```
+Employee 1: created with the non-parameterized constructor, which creates its own Laptop
+Enter employee id: Enter employee name: Enter laptop brand: Enter RAM in GB: Enter laptop price:
+Employee 1 details:
+Employee id   : 101
+Employee name : Rohit Sharma
+Employee has a laptop:
+Laptop brand : HP
+RAM in GB    : 8
+Laptop price : 45000.0
+toString()    : Employee[id=101, name=Rohit Sharma, Laptop[brand=HP, ramInGb=8, price=45000.0]]
+
+Employee 2: created with the parameterized constructor and a Laptop passed in
+Employee 2 details:
+Employee id   : 102
+Employee name : Mandakini Manjal
+Employee has a laptop:
+Laptop brand : Dell
+RAM in GB    : 16
+Laptop price : 62000.0
+toString()    : Employee[id=102, name=Mandakini Manjal, Laptop[brand=Dell, ramInGb=16, price=62000.0]]
+```
+
+### Task 46 (22-12 session, Task 4) - `java task46.Task46Main` (input typed: 9876501234 / Nokia / 4G)
+
+```
+CellPhone 1: created with the non-parameterized constructor
+Enter phone number: Enter brand: Enter network type:
+CellPhone 1 details:
+Phone number : 9876501234
+Brand        : Nokia
+Network type : 4G
+toString()   : CellPhone[number=9876501234, brand=Nokia, networkType=4G]
+
+SmartPhone 1: created with the parameterized constructor
+SmartPhone 1 details:
+Phone number : 9876543210
+Brand        : Samsung
+Operating system: Android
+Screen inches   : 6.5
+toString()      : SmartPhone[number=9876543210, brand=Samsung, operatingSystem=Android, screenSizeInInches=6.5]
+
+LandLinePhone 1: created with the parameterized constructor
+LandLinePhone 1 details:
+Phone number : 02023456789
+Brand        : Beetel
+Extension    : 214
+toString()   : LandLinePhone[number=02023456789, brand=Beetel, extensionNumber=214]
+
+Phone 1: created with the parameterized constructor
+Phone 1 details:
+Phone number : 9876543210
+Brand        : Samsung
+```
+
+### Task 47 (23-12 session, Task 1) - `java task47.Task47Main` (input typed: 104 / Rohit Sharma / 9876501234 / Nokia)
+
+```
+Employee 1: created with the non-parameterized constructor, which creates its own Phone
+Enter employee id: Enter employee name: Enter phone number: Enter phone model:
+Employee 1 details:
+Employee id   : 104
+Employee name : Rohit Sharma
+Employee has a phone:
+Phone number : 9876501234
+Phone model  : Nokia
+toString()    : Employee[id=104, name=Rohit Sharma, Phone[number=9876501234, model=Nokia]]
+
+Employee 2: created with the parameterized constructor and a Phone passed in
+Employee 2 details:
+Employee id   : 103
+Employee name : Mandakini Manjal
+Employee has a phone:
+Phone number : 9876543210
+Phone model  : Realme
+toString()    : Employee[id=103, name=Mandakini Manjal, Phone[number=9876543210, model=Realme]]
+```
+
+### Task 48 (23-12 session, Task 2) - `java task48.Task48Main` (input typed: MH12XY9876 / Maruti Swift / 800000 / Petrol / 106.5 / MRF / 15 / Tubeless / 4)
+
+```
+Car 1: created with the non-parameterized constructor, which creates its own Fuel and Tyre
+Enter vehicle number: Enter brand: Enter price: Enter fuel name: Enter price per litre: Enter tyre brand: Enter tyre size in inches: Enter tyre type: Enter number of doors:
+Car 1 details:
+Vehicle number : MH12XY9876
+Brand          : Maruti Swift
+Price          : 800000.0
+Vehicle has a fuel:
+Fuel name       : Petrol
+Price per litre : 106.5
+Vehicle has a tyre:
+Tyre brand      : MRF
+Tyre size       : 15.0
+Tyre type       : Tubeless
+Number of doors: 4
+toString()     : Car[number=MH12XY9876, brand=Maruti Swift, price=800000.0, Fuel[name=Petrol, pricePerLitre=106.5], Tyre[brand=MRF, sizeInInches=15.0, type=Tubeless], numberOfDoors=4]
+
+Car 2: created with the parameterized constructor, a Petrol and a Tyre passed in
+Car 2 details:
+Vehicle number : MH12AB1234
+Brand          : Tata Nexon
+Price          : 1500000.0
+Vehicle has a fuel:
+Fuel name       : Petrol
+Price per litre : 106.5
+Octane rating   : 91
+Vehicle has a tyre:
+Tyre brand      : MRF
+Tyre size       : 16.0
+Tyre type       : Tubeless
+Number of doors: 4
+toString()     : Car[number=MH12AB1234, brand=Tata Nexon, price=1500000.0, Petrol[name=Petrol, pricePerLitre=106.5, octaneRating=91], Tyre[brand=MRF, sizeInInches=16.0, type=Tubeless], numberOfDoors=4]
+
+Bike 1: created with the parameterized constructor, a CNG and a Tyre passed in
+Bike 1 details:
+Vehicle number : MH12EF5678
+Brand          : Honda Shine
+Price          : 95000.0
+Vehicle has a fuel:
+Fuel name       : CNG
+Price per litre : 76.0
+Cylinder in kg  : 5.0
+Vehicle has a tyre:
+Tyre brand      : CEAT
+Tyre size       : 18.0
+Tyre type       : Tubeless
+Engine cc      : 125
+toString()     : Bike[number=MH12EF5678, brand=Honda Shine, price=95000.0, CNG[name=CNG, pricePerLitre=76.0, cylinderCapacityInKg=5.0], Tyre[brand=CEAT, sizeInInches=18.0, type=Tubeless], engineCc=125]
+
+Truck 1: created with the parameterized constructor, a Diesel and a Tyre passed in
+Truck 1 details:
+Vehicle number : MH12GH9012
+Brand          : Tata 407
+Price          : 1200000.0
+Vehicle has a fuel:
+Fuel name       : Diesel
+Price per litre : 94.2
+Pump name       : Kiran Pump
+Vehicle has a tyre:
+Tyre brand      : Apollo
+Tyre size       : 20.0
+Tyre type       : Tube
+Load capacity  : 2.5
+toString()     : Truck[number=MH12GH9012, brand=Tata 407, price=1200000.0, Diesel[name=Diesel, pricePerLitre=94.2, pumpName=Kiran Pump], Tyre[brand=Apollo, sizeInInches=20.0, type=Tube], loadCapacityInTons=2.5]
+
+AutoRikshaw 1: created with the parameterized constructor, a CNG and a Tyre passed in
+AutoRikshaw 1 details:
+Vehicle number : MH12JK3456
+Brand          : Bajaj RE
+Price          : 250000.0
+Vehicle has a fuel:
+Fuel name       : CNG
+Price per litre : 76.0
+Cylinder in kg  : 3.0
+Vehicle has a tyre:
+Tyre brand      : MRF
+Tyre size       : 12.0
+Tyre type       : Tubeless
+Seating capacity: 3
+toString()     : AutoRikshaw[number=MH12JK3456, brand=Bajaj RE, price=250000.0, CNG[name=CNG, pricePerLitre=76.0, cylinderCapacityInKg=3.0], Tyre[brand=MRF, sizeInInches=12.0, type=Tubeless], seatingCapacity=3]
 ```
