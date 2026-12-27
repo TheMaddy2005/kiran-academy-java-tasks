@@ -7,22 +7,22 @@ public class Task26Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        ReverseString firstString = new ReverseString();
+        UpperCase firstString = new UpperCase();
         firstString.showHeading("String 1: created with the non-parameterized constructor");
         firstString.accept(sc);
         firstString.showHeading("String 1 details:");
         firstString.show();
-        firstString.showReverse("String 1 in reverse: ");
+        firstString.showUpper("String 1 in upper case: ");
 
-        ReverseString secondString = new ReverseString("Radha");
+        UpperCase secondString = new UpperCase("Orange is a Fruit");
         secondString.showHeading("String 2: created with the parameterized constructor");
         secondString.showHeading("String 2 details:");
         secondString.show();
-        secondString.showReverse("String 2 in reverse: ");
+        secondString.showUpper("String 2 in upper case: ");
 
-        ReverseString emptyString = new ReverseString();
+        UpperCase emptyString = new UpperCase();
         emptyString.showHeading("String 3: empty string");
-        emptyString.showReverse("String 3 in reverse: ");
+        emptyString.showUpper("String 3 in upper case: ");
 
         sc.close();
     }

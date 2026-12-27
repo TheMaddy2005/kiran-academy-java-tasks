@@ -7,27 +7,32 @@ public class Task34Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        RemoveSpecialSymbols firstString = new RemoveSpecialSymbols();
+        Palindrome firstString = new Palindrome();
         firstString.showHeading("String 1: created with the non-parameterized constructor");
         firstString.accept(sc);
         firstString.showHeading("String 1 details:");
         firstString.show();
-        firstString.showWithoutSymbols("String 1 without special symbols: ");
+        firstString.showResult("String 1: ");
 
-        RemoveSpecialSymbols secondString = new RemoveSpecialSymbols("Was It a car, or a cat I saw?");
+        Palindrome secondString = new Palindrome("level");
         secondString.showHeading("String 2: created with the parameterized constructor");
         secondString.showHeading("String 2 details:");
         secondString.show();
-        secondString.showWithoutSymbols("String 2 without special symbols: ");
+        secondString.showResult("String 2: ");
 
-        RemoveSpecialSymbols symbolString = new RemoveSpecialSymbols("abc@123#xyz!");
-        symbolString.showHeading("String 3: a string with symbols and digits");
-        symbolString.show();
-        symbolString.showWithoutSymbols("String 3 without special symbols: ");
+        Palindrome thirdString = new Palindrome("Was it a car or a cat I saw?");
+        thirdString.showHeading("String 3: a sentence");
+        thirdString.show();
+        thirdString.showResult("String 3: ");
 
-        RemoveSpecialSymbols emptyString = new RemoveSpecialSymbols();
-        emptyString.showHeading("String 4: empty string");
-        emptyString.showWithoutSymbols("String 4 without special symbols: ");
+        Palindrome fourthString = new Palindrome("Java");
+        fourthString.showHeading("String 4: a word that is not a palindrome");
+        fourthString.show();
+        fourthString.showResult("String 4: ");
+
+        Palindrome emptyString = new Palindrome();
+        emptyString.showHeading("String 5: empty string");
+        emptyString.showResult("String 5: ");
 
         sc.close();
     }

@@ -1,54 +1,54 @@
-# Kiran Academy - Java Class Tasks (4 to 48)
+# Kiran Academy - Java Class Tasks (1 to 45)
 
 ## Packages and files
 
 | Task | Package / folder | Files |
 |------|------------------|-------|
-| 4. Print the count of objects created of a class | `task4` | `Counter.java`, `Task4Main.java` |
-| 5. Class `Car` with encapsulation and both constructors | `task5` | `Car.java`, `Task5Main.java` |
-| 6. Class `Book` with encapsulation and both constructors | `task6` | `Book.java`, `Task6Main.java` |
-| 7. 09-12 session, Task 1: class `Book` with three constructors | `task7` | `Book.java`, `Task7Main.java` |
-| 8. 09-12 session, Task 2: class `Account` with constructor validation | `task8` | `Account.java`, `Task8Main.java` |
-| 9. 10-12 session, Task 1: class `Student` with encapsulation and both constructors | `task9` | `Student.java`, `StudentMain.java` |
-| 10. 10-12 session, Task 2: array program that prints the numbers divisible by 3 and 5 | `task10` | `NumberArray.java`, `Task10Main.java` |
-| 11. 10-12 session, Task 3: method that returns the sum of array elements | `task11` | `ArraySum.java`, `Task11Main.java` |
-| 12. 11-12 session, Task 1: method to find the 2nd largest number in an array | `task12` | `SecondLargest.java`, `Task12Main.java` |
-| 13. 11-12 session, Task 2: method to find the 2nd smallest number in an array | `task13` | `SecondSmallest.java`, `Task13Main.java` |
-| 14. 11-12 session, Task 3: class `Employee`, 5 employees sorted by salary and by age | `task14` | `Employee.java`, `EmployeeMain.java` |
-| 15. 14-12 session, 1D array method 1: count the even and odd elements of an array | `task15` | `EvenOddCount.java`, `Task15Main.java` |
-| 16. 14-12 session, 1D array method 2: copy one array into another array | `task16` | `ArrayCopy.java`, `Task16Main.java` |
-| 17. 14-12 session, 1D array method 4: print the array from left to right | `task17` | `LeftToRight.java`, `Task17Main.java` |
-| 18. 14-12 session, 1D array method 5: print the array from right to left | `task18` | `RightToLeft.java`, `Task18Main.java` |
-| 19. 14-12 session, Task 1: print the array from the k-th position | `task19` | `FromPosition.java`, `Task19Main.java` |
-| 20. 14-12 session, Task 2: class `Netflix` with a 10-customer store, sorting and a menu | `task20` | `Netflix.java`, `NetflixManager.java`, `NetflixMain.java` |
-| 21. 14-12 session, Task 3: reverse the elements of an array | `task21` | `ArrayReverse.java`, `Task21Main.java` |
-| 22. 14-12 session, Task 4: multiplication of two 2D arrays | `task22` | `MatrixMultiply.java`, `Task22Main.java` |
-| 23. 16-12 session, method exercise 1: print a String | `task23` | `PrintString.java`, `Task23Main.java` |
-| 24. 16-12 session, method exercise 2: print the vowels of a String | `task24` | `PrintVowels.java`, `Task24Main.java` |
-| 25. 16-12 session, method exercise 3: count the vowels of a String | `task25` | `CountVowels.java`, `Task25Main.java` |
-| 26. 16-12 session, method exercise 4: print a String in reverse | `task26` | `ReverseString.java`, `Task26Main.java` |
-| 27. 16-12 session, method exercise 5: count the spaces in a String | `task27` | `CountSpaces.java`, `Task27Main.java` |
-| 28. 16-12 session, method exercise 6: convert a String into lower case | `task28` | `LowerCase.java`, `Task28Main.java` |
-| 29. 16-12 session, method exercise 7: convert a String into upper case | `task29` | `UpperCase.java`, `Task29Main.java` |
-| 30. 16-12 session, Task 1: convert a String into title case | `task30` | `TitleCase.java`, `Task30Main.java` |
-| 31. 16-12 session, Task 2: reverse each word in a sentence | `task31` | `ReverseEachWord.java`, `Task31Main.java` |
-| 32. 16-12 session, Task 3: reverse a sentence | `task32` | `ReverseSentence.java`, `Task32Main.java` |
-| 33. 16-12 session, Task 4: remove the spaces from a String | `task33` | `RemoveSpaces.java`, `Task33Main.java` |
-| 34. 16-12 session, Task 5: remove the special symbols from a String | `task34` | `RemoveSpecialSymbols.java`, `Task34Main.java` |
-| 35. 17-12 session, Task 1: count the total number of digits in a String | `task35` | `CountDigits.java`, `Task35Main.java` |
-| 36. 17-12 session, Task 2: remove the digits from a String | `task36` | `RemoveDigits.java`, `Task36Main.java` |
-| 37. 17-12 session, Task 3: check whether a String is a palindrome | `task37` | `Palindrome.java`, `Task37Main.java` |
-| 38. 17-12 session, Task 4: check whether two Strings are anagrams | `task38` | `Anagram.java`, `Task38Main.java` |
-| 39. 17-12 session, Task 5: check whether a String is a pangram | `task39` | `Pangram.java`, `Task39Main.java` |
-| 40. 18-12 session, Task 1: class `Metal` and its subclass `Gold` | `task40` | `Metal.java`, `Gold.java`, `MetalMain.java` |
-| 41. 21-12 session, Task 1: class `Fuel` with the subclasses `Petrol` and `Diesel` | `task41` | `Fuel.java`, `Petrol.java`, `Diesel.java`, `FuelMain.java` |
-| 42. 21-12 session, Task 2: `Vehicle` with `Car`, `Bike`, `Truck`, `AutoRikshaw` and their electric subclasses | `task42` | `Vehicle.java`, `Car.java`, `Bike.java`, `Truck.java`, `AutoRikshaw.java`, `ElectricCar.java`, `ElectricBike.java`, `ElectricAutoRikshaw.java`, `VehicleMain.java` |
-| 43. 22-12 session, Task 1: class `Login` and class `Employee` that has a `Login` | `task43` | `Login.java`, `Employee.java`, `Task43Main.java` |
-| 44. 22-12 session, Task 2: class `Lift` and class `Building` that has a `Lift` | `task44` | `Lift.java`, `Building.java`, `Task44Main.java` |
-| 45. 22-12 session, Task 3: class `Laptop` and class `Employee` that has a `Laptop` | `task45` | `Laptop.java`, `Employee.java`, `Task45Main.java` |
-| 46. 22-12 session, Task 4: class `Phone` with `CellPhone`, `SmartPhone` and `LandLinePhone` | `task46` | `Phone.java`, `CellPhone.java`, `SmartPhone.java`, `LandLinePhone.java`, `Task46Main.java` |
-| 47. 23-12 session, Task 1: class `Phone` and class `Employee` that has a `Phone`, using `this` | `task47` | `Phone.java`, `Employee.java`, `Task47Main.java` |
-| 48. 23-12 session, Task 2: `Fuel` (`Petrol`, `Diesel`, `CNG`) and `Vehicle` (`Car`, `Bike`, `Truck`, `AutoRikshaw`) that has a `Fuel` and a `Tyre` | `task48` | `Fuel.java`, `Petrol.java`, `Diesel.java`, `CNG.java`, `Tyre.java`, `Vehicle.java`, `Car.java`, `Bike.java`, `Truck.java`, `AutoRikshaw.java`, `Task48Main.java` |
+| 1. Print the count of objects created of a class | `task1` | `Counter.java`, `Task1Main.java` |
+| 2. Class `Car` with encapsulation and both constructors | `task2` | `Car.java`, `Task2Main.java` |
+| 3. Class `Book` with encapsulation and both constructors | `task3` | `Book.java`, `Task3Main.java` |
+| 4. 09-12 session, Task 1: class `Book` with three constructors | `task4` | `Book.java`, `Task4Main.java` |
+| 5. 09-12 session, Task 2: class `Account` with constructor validation | `task5` | `Account.java`, `Task5Main.java` |
+| 6. 10-12 session, Task 1: class `Student` with encapsulation and both constructors | `task6` | `Student.java`, `StudentMain.java` |
+| 7. 10-12 session, Task 2: array program that prints the numbers divisible by 3 and 5 | `task7` | `NumberArray.java`, `Task7Main.java` |
+| 8. 10-12 session, Task 3: method that returns the sum of array elements | `task8` | `ArraySum.java`, `Task8Main.java` |
+| 9. 11-12 session, Task 1: method to find the 2nd largest number in an array | `task9` | `SecondLargest.java`, `Task9Main.java` |
+| 10. 11-12 session, Task 2: method to find the 2nd smallest number in an array | `task10` | `SecondSmallest.java`, `Task10Main.java` |
+| 11. 11-12 session, Task 3: class `Employee`, 5 employees sorted by salary and by age | `task11` | `Employee.java`, `EmployeeMain.java` |
+| 12. 14-12 session, 1D array method 1: count the even and odd elements of an array | `task12` | `EvenOddCount.java`, `Task12Main.java` |
+| 13. 14-12 session, 1D array method 2: copy one array into another array | `task13` | `ArrayCopy.java`, `Task13Main.java` |
+| 14. 14-12 session, 1D array method 4: print the array from left to right | `task14` | `LeftToRight.java`, `Task14Main.java` |
+| 15. 14-12 session, 1D array method 5: print the array from right to left | `task15` | `RightToLeft.java`, `Task15Main.java` |
+| 16. 14-12 session, Task 1: print the array from the k-th position | `task16` | `FromPosition.java`, `Task16Main.java` |
+| 17. 14-12 session, Task 2: class `Netflix` with a 10-customer store, sorting and a menu | `task17` | `Netflix.java`, `NetflixManager.java`, `NetflixMain.java` |
+| 18. 14-12 session, Task 3: reverse the elements of an array | `task18` | `ArrayReverse.java`, `Task18Main.java` |
+| 19. 14-12 session, Task 4: multiplication of two 2D arrays | `task19` | `MatrixMultiply.java`, `Task19Main.java` |
+| 20. 16-12 session, method exercise 1: print a String | `task20` | `PrintString.java`, `Task20Main.java` |
+| 21. 16-12 session, method exercise 2: print the vowels of a String | `task21` | `PrintVowels.java`, `Task21Main.java` |
+| 22. 16-12 session, method exercise 3: count the vowels of a String | `task22` | `CountVowels.java`, `Task22Main.java` |
+| 23. 16-12 session, method exercise 4: print a String in reverse | `task23` | `ReverseString.java`, `Task23Main.java` |
+| 24. 16-12 session, method exercise 5: count the spaces in a String | `task24` | `CountSpaces.java`, `Task24Main.java` |
+| 25. 16-12 session, method exercise 6: convert a String into lower case | `task25` | `LowerCase.java`, `Task25Main.java` |
+| 26. 16-12 session, method exercise 7: convert a String into upper case | `task26` | `UpperCase.java`, `Task26Main.java` |
+| 27. 16-12 session, Task 1: convert a String into title case | `task27` | `TitleCase.java`, `Task27Main.java` |
+| 28. 16-12 session, Task 2: reverse each word in a sentence | `task28` | `ReverseEachWord.java`, `Task28Main.java` |
+| 29. 16-12 session, Task 3: reverse a sentence | `task29` | `ReverseSentence.java`, `Task29Main.java` |
+| 30. 16-12 session, Task 4: remove the spaces from a String | `task30` | `RemoveSpaces.java`, `Task30Main.java` |
+| 31. 16-12 session, Task 5: remove the special symbols from a String | `task31` | `RemoveSpecialSymbols.java`, `Task31Main.java` |
+| 32. 17-12 session, Task 1: count the total number of digits in a String | `task32` | `CountDigits.java`, `Task32Main.java` |
+| 33. 17-12 session, Task 2: remove the digits from a String | `task33` | `RemoveDigits.java`, `Task33Main.java` |
+| 34. 17-12 session, Task 3: check whether a String is a palindrome | `task34` | `Palindrome.java`, `Task34Main.java` |
+| 35. 17-12 session, Task 4: check whether two Strings are anagrams | `task35` | `Anagram.java`, `Task35Main.java` |
+| 36. 17-12 session, Task 5: check whether a String is a pangram | `task36` | `Pangram.java`, `Task36Main.java` |
+| 37. 18-12 session, Task 1: class `Metal` and its subclass `Gold` | `task37` | `Metal.java`, `Gold.java`, `MetalMain.java` |
+| 38. 21-12 session, Task 1: class `Fuel` with the subclasses `Petrol` and `Diesel` | `task38` | `Fuel.java`, `Petrol.java`, `Diesel.java`, `FuelMain.java` |
+| 39. 21-12 session, Task 2: `Vehicle` with `Car`, `Bike`, `Truck`, `AutoRikshaw` and their electric subclasses | `task39` | `Vehicle.java`, `Car.java`, `Bike.java`, `Truck.java`, `AutoRikshaw.java`, `ElectricCar.java`, `ElectricBike.java`, `ElectricAutoRikshaw.java`, `VehicleMain.java` |
+| 40. 22-12 session, Task 1: class `Login` and class `Employee` that has a `Login` | `task40` | `Login.java`, `Employee.java`, `Task40Main.java` |
+| 41. 22-12 session, Task 2: class `Lift` and class `Building` that has a `Lift` | `task41` | `Lift.java`, `Building.java`, `Task41Main.java` |
+| 42. 22-12 session, Task 3: class `Laptop` and class `Employee` that has a `Laptop` | `task42` | `Laptop.java`, `Employee.java`, `Task42Main.java` |
+| 43. 22-12 session, Task 4: class `Phone` with `CellPhone`, `SmartPhone` and `LandLinePhone` | `task43` | `Phone.java`, `CellPhone.java`, `SmartPhone.java`, `LandLinePhone.java`, `Task43Main.java` |
+| 44. 23-12 session, Task 1: class `Phone` and class `Employee` that has a `Phone`, using `this` | `task44` | `Phone.java`, `Employee.java`, `Task44Main.java` |
+| 45. 23-12 session, Task 2: `Fuel` (`Petrol`, `Diesel`, `CNG`) and `Vehicle` (`Car`, `Bike`, `Truck`, `AutoRikshaw`) that has a `Fuel` and a `Tyre` | `task45` | `Fuel.java`, `Petrol.java`, `Diesel.java`, `CNG.java`, `Tyre.java`, `Vehicle.java`, `Car.java`, `Bike.java`, `Truck.java`, `AutoRikshaw.java`, `Task45Main.java` |
 
 Each task is its own package. The domain classes hold the fields, the
 constructors, the getters and setters, the validation, the array and String
@@ -62,23 +62,26 @@ its methods and closes the Scanner.
 From the repository root:
 
 ```
+javac task1/*.java && java task1.Task1Main
+javac task2/*.java && java task2.Task2Main
+javac task3/*.java && java task3.Task3Main
 javac task4/*.java && java task4.Task4Main
 javac task5/*.java && java task5.Task5Main
-javac task6/*.java && java task6.Task6Main
+javac task6/*.java && java task6.StudentMain
 javac task7/*.java && java task7.Task7Main
 javac task8/*.java && java task8.Task8Main
-javac task9/*.java && java task9.StudentMain
+javac task9/*.java && java task9.Task9Main
 javac task10/*.java && java task10.Task10Main
-javac task11/*.java && java task11.Task11Main
+javac task11/*.java && java task11.EmployeeMain
 javac task12/*.java && java task12.Task12Main
 javac task13/*.java && java task13.Task13Main
-javac task14/*.java && java task14.EmployeeMain
+javac task14/*.java && java task14.Task14Main
 javac task15/*.java && java task15.Task15Main
 javac task16/*.java && java task16.Task16Main
-javac task17/*.java && java task17.Task17Main
+javac task17/*.java && java task17.NetflixMain
 javac task18/*.java && java task18.Task18Main
 javac task19/*.java && java task19.Task19Main
-javac task20/*.java && java task20.NetflixMain
+javac task20/*.java && java task20.Task20Main
 javac task21/*.java && java task21.Task21Main
 javac task22/*.java && java task22.Task22Main
 javac task23/*.java && java task23.Task23Main
@@ -95,18 +98,15 @@ javac task33/*.java && java task33.Task33Main
 javac task34/*.java && java task34.Task34Main
 javac task35/*.java && java task35.Task35Main
 javac task36/*.java && java task36.Task36Main
-javac task37/*.java && java task37.Task37Main
-javac task38/*.java && java task38.Task38Main
-javac task39/*.java && java task39.Task39Main
-javac task40/*.java && java task40.MetalMain
-javac task41/*.java && java task41.FuelMain
-javac task42/*.java && java task42.VehicleMain
+javac task37/*.java && java task37.MetalMain
+javac task38/*.java && java task38.FuelMain
+javac task39/*.java && java task39.VehicleMain
+javac task40/*.java && java task40.Task40Main
+javac task41/*.java && java task41.Task41Main
+javac task42/*.java && java task42.Task42Main
 javac task43/*.java && java task43.Task43Main
 javac task44/*.java && java task44.Task44Main
 javac task45/*.java && java task45.Task45Main
-javac task46/*.java && java task46.Task46Main
-javac task47/*.java && java task47.Task47Main
-javac task48/*.java && java task48.Task48Main
 ```
 
 Almost every main asks for input, so type the values and press Enter.
@@ -114,7 +114,7 @@ Almost every main asks for input, so type the values and press Enter.
 
 ## Output
 
-### Task 4 - `java task4.Task4Main`
+### Task 1 - `java task1.Task1Main`
 
 ```
 Before creating any object:
@@ -129,7 +129,7 @@ Objects created so far: 3
 Count read with getCount() = 3
 ```
 
-### Task 5 - `java task5.Task5Main` (input typed: Hyundai Creta / Red / 1200000)
+### Task 2 - `java task2.Task2Main` (input typed: Hyundai Creta / Red / 1200000)
 
 ```
 Car 1: created with the non-parameterized constructor
@@ -153,7 +153,7 @@ Car price : 825000.0
 Reading one property with a getter: color = White
 ```
 
-### Task 6 - `java task6.Task6Main` (input typed: Effective Java / Joshua Bloch / 3500)
+### Task 3 - `java task3.Task3Main` (input typed: Effective Java / Joshua Bloch / 3500)
 
 ```
 Book 1: created with the non-parameterized constructor
@@ -177,7 +177,7 @@ Book price  : 399.0
 Reading one property with a getter: author = Yashavant Kanetkar
 ```
 
-### Task 7 (09-12 session, Task 1) - `java task7.Task7Main` (input typed: Effective Java / Joshua Bloch / 3500)
+### Task 4 (09-12 session, Task 1) - `java task4.Task4Main` (input typed: Effective Java / Joshua Bloch / 3500)
 
 ```
 Book 1: created with the non-parameterized constructor
@@ -202,7 +202,7 @@ Book price  : 3500.0
 Reading one property with a getter: title = Effective Java
 ```
 
-### Task 8 (09-12 session, Task 2) - `java task8.Task8Main` (input typed: SBIN0001234 / 25000)
+### Task 5 (09-12 session, Task 2) - `java task5.Task5Main` (input typed: SBIN0001234 / 25000)
 
 ```
 Account 1: created with the non-parameterized constructor
@@ -233,7 +233,7 @@ Account number : Not given
 Balance        : 0.0
 ```
 
-### Task 9 (10-12 session, Task 1) - `java task9.StudentMain` (input typed: Rohit Sharma / 18 / Python)
+### Task 6 (10-12 session, Task 1) - `java task6.StudentMain` (input typed: Rohit Sharma / 18 / Python)
 
 ```
 Student 1: created with the non-parameterized constructor
@@ -257,7 +257,7 @@ Course       : Core Java
 Reading one property with a getter: name = Mandakini Manjal
 ```
 
-### Task 10 (10-12 session, Task 2) - `java task10.Task10Main` (input typed: 5 numbers - 15, 9, 30, 7, 45)
+### Task 7 (10-12 session, Task 2) - `java task7.Task7Main` (input typed: 5 numbers - 15, 9, 30, 7, 45)
 
 ```
 Array 1: created with the non-parameterized constructor
@@ -279,7 +279,7 @@ Array 3: empty array
 Numbers divisible by 3 and 5: none
 ```
 
-### Task 11 (10-12 session, Task 3) - `java task11.Task11Main` (input typed: 4 numbers - 10, 20, 30, 40)
+### Task 8 (10-12 session, Task 3) - `java task8.Task8Main` (input typed: 4 numbers - 10, 20, 30, 40)
 
 ```
 Array 1: created with the non-parameterized constructor
@@ -299,7 +299,7 @@ Array 3: empty array
 Sum of array 3 elements: sum = 0
 ```
 
-### Task 12 (11-12 session, Task 1) - `java task12.Task12Main` (input typed: 5 numbers - 34, 78, 12, 90, 45)
+### Task 9 (11-12 session, Task 1) - `java task9.Task9Main` (input typed: 5 numbers - 34, 78, 12, 90, 45)
 
 ```
 Array 1: created with the non-parameterized constructor
@@ -326,7 +326,7 @@ Numbers: none
 Second largest: none, need at least two distinct numbers.
 ```
 
-### Task 13 (11-12 session, Task 2) - `java task13.Task13Main` (input typed: 5 numbers - 34, 78, 12, 90, 45)
+### Task 10 (11-12 session, Task 2) - `java task10.Task10Main` (input typed: 5 numbers - 34, 78, 12, 90, 45)
 
 ```
 Array 1: created with the non-parameterized constructor
@@ -353,7 +353,7 @@ Numbers: none
 Second smallest: none, need at least two distinct numbers.
 ```
 
-### Task 14 (11-12 session, Task 3) - `java task14.EmployeeMain`
+### Task 11 (11-12 session, Task 3) - `java task11.EmployeeMain`
 
 ```
 5 employees:
@@ -435,7 +435,7 @@ Employee age    : 22
 Employee salary : 45000.0
 ```
 
-### Task 15 (14-12 session, 1D array method 1) - `java task15.Task15Main` (input typed: 5 numbers - 12, 7, 8, 15, 20)
+### Task 12 (14-12 session, 1D array method 1) - `java task12.Task12Main` (input typed: 5 numbers - 12, 7, 8, 15, 20)
 
 ```
 Array 1: created with the non-parameterized constructor
@@ -461,7 +461,7 @@ Even elements : 0
 Odd elements  : 0
 ```
 
-### Task 16 (14-12 session, 1D array method 2) - `java task16.Task16Main` (input typed: 5 numbers - 5, 4, 6, 3, 2)
+### Task 13 (14-12 session, 1D array method 2) - `java task13.Task13Main` (input typed: 5 numbers - 5, 4, 6, 3, 2)
 
 ```
 Array 1: created with the non-parameterized constructor
@@ -490,7 +490,7 @@ Copy     : none
 Same array object: false
 ```
 
-### Task 17 (14-12 session, 1D array method 4) - `java task17.Task17Main` (input typed: 5 numbers - 5, 4, 6, 3, 2)
+### Task 14 (14-12 session, 1D array method 4) - `java task14.Task14Main` (input typed: 5 numbers - 5, 4, 6, 3, 2)
 
 ```
 Array 1: created with the non-parameterized constructor
@@ -513,7 +513,7 @@ Array 3 printed from left to right:
 Array: none
 ```
 
-### Task 18 (14-12 session, 1D array method 5) - `java task18.Task18Main` (input typed: 5 numbers - 5, 4, 6, 3, 2)
+### Task 15 (14-12 session, 1D array method 5) - `java task15.Task15Main` (input typed: 5 numbers - 5, 4, 6, 3, 2)
 
 ```
 Array 1: created with the non-parameterized constructor
@@ -536,7 +536,7 @@ Array 3 printed from right to left:
 Array: none
 ```
 
-### Task 19 (14-12 session, Task 1) - `java task19.Task19Main` (input typed: 5 numbers - 10, 20, 30, 40, 50)
+### Task 16 (14-12 session, Task 1) - `java task16.Task16Main` (input typed: 5 numbers - 10, 20, 30, 40, 50)
 
 ```
 Array 1: created with the non-parameterized constructor
@@ -565,7 +565,7 @@ Array 3 printed from the 2nd position:
 Array is empty.
 ```
 
-### Task 20 (14-12 session, Task 2) - `java task20.NetflixMain` (menu choices fed: 1 x4, 5, 2, 2, 3, 4, 5, 6)
+### Task 17 (14-12 session, Task 2) - `java task17.NetflixMain` (menu choices fed: 1 x4, 5, 2, 2, 3, 4, 5, 6)
 
 ```
 1. Add Customer
@@ -661,7 +661,7 @@ Subscription  : 499.0
 Enter your choice: Bye.
 ```
 
-### Task 21 (14-12 session, Task 3) - `java task21.Task21Main` (input typed: 5 numbers - 4, 5, 6, 7, 0)
+### Task 18 (14-12 session, Task 3) - `java task18.Task18Main` (input typed: 5 numbers - 4, 5, 6, 7, 0)
 
 ```
 Array 1: created with the non-parameterized constructor
@@ -686,7 +686,7 @@ Array 3: empty array after reverse:
 Numbers: none
 ```
 
-### Task 22 (14-12 session, Task 4) - `java task22.Task22Main` (input typed: 2 x 2 matrix A = 1, 2, 3, 4 and 2 x 2 matrix B = 5, 6, 7, 8)
+### Task 19 (14-12 session, Task 4) - `java task19.Task19Main` (input typed: 2 x 2 matrix A = 1, 2, 3, 4 and 2 x 2 matrix B = 5, 6, 7, 8)
 
 ```
 Matrices 1: created with the non-parameterized constructor
@@ -734,7 +734,7 @@ Matrices 4: empty matrices
 These matrices cannot be multiplied: both matrices must be non-empty and columns of A must equal rows of B.
 ```
 
-### Task 23 (16-12 session, method exercise 1) - `java task23.Task23Main` (input typed: Hello Kiran Academy)
+### Task 20 (16-12 session, method exercise 1) - `java task20.Task20Main` (input typed: Hello Kiran Academy)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -757,7 +757,7 @@ String 3 printed:
 none, the string is empty.
 ```
 
-### Task 24 (16-12 session, method exercise 2) - `java task24.Task24Main` (input typed: Kiran Academy)
+### Task 21 (16-12 session, method exercise 2) - `java task21.Task21Main` (input typed: Kiran Academy)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -782,7 +782,7 @@ String 4: empty string
 String 4 vowels: none, the string is empty.
 ```
 
-### Task 25 (16-12 session, method exercise 3) - `java task25.Task25Main` (input typed: Kiran Academy)
+### Task 22 (16-12 session, method exercise 3) - `java task22.Task22Main` (input typed: Kiran Academy)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -807,7 +807,7 @@ String 4: empty string
 String 4 vowel count: 0
 ```
 
-### Task 26 (16-12 session, method exercise 4) - `java task26.Task26Main` (input typed: Java is easy)
+### Task 23 (16-12 session, method exercise 4) - `java task23.Task23Main` (input typed: Java is easy)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -827,7 +827,7 @@ String 3: empty string
 String 3 in reverse: none, the string is empty.
 ```
 
-### Task 27 (16-12 session, method exercise 5) - `java task27.Task27Main` (input typed: Java is easy)
+### Task 24 (16-12 session, method exercise 5) - `java task24.Task24Main` (input typed: Java is easy)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -852,7 +852,7 @@ String 4: empty string
 String 4 space count: 0
 ```
 
-### Task 28 (16-12 session, method exercise 6) - `java task28.Task28Main` (input typed: Orange is a Fruit)
+### Task 25 (16-12 session, method exercise 6) - `java task25.Task25Main` (input typed: Orange is a Fruit)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -872,7 +872,7 @@ String 3: empty string
 String 3 in lower case: none, the string is empty.
 ```
 
-### Task 29 (16-12 session, method exercise 7) - `java task29.Task29Main` (input typed: Orange is a Fruit)
+### Task 26 (16-12 session, method exercise 7) - `java task26.Task26Main` (input typed: Orange is a Fruit)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -892,7 +892,7 @@ String 3: empty string
 String 3 in upper case: none, the string is empty.
 ```
 
-### Task 30 (16-12 session, Task 1) - `java task30.Task30Main` (input typed: java is easy)
+### Task 27 (16-12 session, Task 1) - `java task27.Task27Main` (input typed: java is easy)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -912,7 +912,7 @@ String 3: empty string
 String 3 in title case: none, the string is empty.
 ```
 
-### Task 31 (16-12 session, Task 2) - `java task31.Task31Main` (input typed: Kiran Academy Java)
+### Task 28 (16-12 session, Task 2) - `java task28.Task28Main` (input typed: Kiran Academy Java)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -937,7 +937,7 @@ String 4: empty string
 String 4 with each word reversed: none, the string is empty.
 ```
 
-### Task 32 (16-12 session, Task 3) - `java task32.Task32Main` (input typed: Kiran Academy Java)
+### Task 29 (16-12 session, Task 3) - `java task29.Task29Main` (input typed: Kiran Academy Java)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -962,7 +962,7 @@ String 4: empty string
 String 4 with the words reversed: none, the string is empty.
 ```
 
-### Task 33 (16-12 session, Task 4) - `java task33.Task33Main` (input typed: Java is easy)
+### Task 30 (16-12 session, Task 4) - `java task30.Task30Main` (input typed: Java is easy)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -987,7 +987,7 @@ String 4: empty string
 String 4 without spaces: none, the string is empty.
 ```
 
-### Task 34 (16-12 session, Task 5) - `java task34.Task34Main` (input typed: Java is easy!!!)
+### Task 31 (16-12 session, Task 5) - `java task31.Task31Main` (input typed: Java is easy!!!)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -1012,7 +1012,7 @@ String 4: empty string
 String 4 without special symbols: none, the string is empty.
 ```
 
-### Task 35 (17-12 session, Task 1) - `java task35.Task35Main` (input typed: Kiran 2026 batch 12)
+### Task 32 (17-12 session, Task 1) - `java task32.Task32Main` (input typed: Kiran 2026 batch 12)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -1037,7 +1037,7 @@ String 4: empty string
 String 4 digit count: 0
 ```
 
-### Task 36 (17-12 session, Task 2) - `java task36.Task36Main` (input typed: abc123def456)
+### Task 33 (17-12 session, Task 2) - `java task33.Task33Main` (input typed: abc123def456)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -1062,7 +1062,7 @@ String 4: empty string
 String 4 without digits: none, the string is empty.
 ```
 
-### Task 37 (17-12 session, Task 3) - `java task37.Task37Main` (input typed: Malayalam)
+### Task 34 (17-12 session, Task 3) - `java task34.Task34Main` (input typed: Malayalam)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -1092,7 +1092,7 @@ String 5: empty string
 String 5: cannot check, the string is empty.
 ```
 
-### Task 38 (17-12 session, Task 4) - `java task38.Task38Main` (input typed: Listen / Silent)
+### Task 35 (17-12 session, Task 4) - `java task35.Task35Main` (input typed: Listen / Silent)
 
 ```
 Pair 1: created with the non-parameterized constructor
@@ -1127,7 +1127,7 @@ Pair 5: empty strings
 Pair 5: cannot check, one of the strings is empty.
 ```
 
-### Task 39 (17-12 session, Task 5) - `java task39.Task39Main` (input typed: Pack my box with five dozen liquor jugs.)
+### Task 36 (17-12 session, Task 5) - `java task36.Task36Main` (input typed: Pack my box with five dozen liquor jugs.)
 
 ```
 String 1: created with the non-parameterized constructor
@@ -1152,7 +1152,7 @@ String 4: empty string
 String 4: cannot check, the string is empty.
 ```
 
-### Task 40 (18-12 session, Task 1) - `java task40.MetalMain` (input typed: Gold / 22 / 6250 / Chain / 12.5)
+### Task 37 (18-12 session, Task 1) - `java task37.MetalMain` (input typed: Gold / 22 / 6250 / Chain / 12.5)
 
 ```
 Gold 1: created with the non-parameterized constructor
@@ -1180,7 +1180,7 @@ Purity        : 18.0
 Rate per gram : 5100.0
 ```
 
-### Task 41 (21-12 session, Task 1) - `java task41.FuelMain` (input typed: Petrol / 106.5 / Kiran Pump / 91)
+### Task 38 (21-12 session, Task 1) - `java task38.FuelMain` (input typed: Petrol / 106.5 / Kiran Pump / 91)
 
 ```
 Petrol 1: created with the non-parameterized constructor
@@ -1211,7 +1211,7 @@ Fuel name       : Petrol
 Price per litre : 106.5
 ```
 
-### Task 42 (21-12 session, Task 2) - `java task42.VehicleMain` (input typed: MH12AB1234 / Tata Nexon EV / 1500000 / 4 / Electric / 40.5 / 350)
+### Task 39 (21-12 session, Task 2) - `java task39.VehicleMain` (input typed: MH12AB1234 / Tata Nexon EV / 1500000 / 4 / Electric / 40.5 / 350)
 
 ```
 ElectricCar 1: created with the non-parameterized constructor
@@ -1266,7 +1266,7 @@ Battery kWh    : 7.4
 Range in km    : 130.0
 ```
 
-### Task 43 (22-12 session, Task 1) - `java task43.Task43Main` (input typed: 100 / Rohit Sharma / Testing / rohit / Test@123 / 2026-12-26)
+### Task 40 (22-12 session, Task 1) - `java task40.Task40Main` (input typed: 100 / Rohit Sharma / Testing / rohit / Test@123 / 2026-12-26)
 
 ```
 Employee 1: created with the non-parameterized constructor, which creates its own Login
@@ -1293,7 +1293,7 @@ Last login date : 2026-12-27
 toString()    : Employee[id=101, name=Mandakini Manjal, department=Development, Login[userName=mandakini, password=Java@123, lastLoginDate=2026-12-27]]
 ```
 
-### Task 44 (22-12 session, Task 2) - `java task44.Task44Main` (input typed: Sunrise Apartments / 5 / 1 / 6 / 2)
+### Task 41 (22-12 session, Task 2) - `java task41.Task41Main` (input typed: Sunrise Apartments / 5 / 1 / 6 / 2)
 
 ```
 Building 1: created with the non-parameterized constructor, which creates its own Lift
@@ -1318,7 +1318,7 @@ Current floor     : 4
 toString()       : Building[name=Kiran Arcade, numberOfFloors=7, Lift[number=2, capacityInPersons=8, currentFloor=4]]
 ```
 
-### Task 45 (22-12 session, Task 3) - `java task45.Task45Main` (input typed: 101 / Rohit Sharma / HP / 8 / 45000)
+### Task 42 (22-12 session, Task 3) - `java task42.Task42Main` (input typed: 101 / Rohit Sharma / HP / 8 / 45000)
 
 ```
 Employee 1: created with the non-parameterized constructor, which creates its own Laptop
@@ -1343,7 +1343,7 @@ Laptop price : 62000.0
 toString()    : Employee[id=102, name=Mandakini Manjal, Laptop[brand=Dell, ramInGb=16, price=62000.0]]
 ```
 
-### Task 46 (22-12 session, Task 4) - `java task46.Task46Main` (input typed: 9876501234 / Nokia / 4G)
+### Task 43 (22-12 session, Task 4) - `java task43.Task43Main` (input typed: 9876501234 / Nokia / 4G)
 
 ```
 CellPhone 1: created with the non-parameterized constructor
@@ -1375,7 +1375,7 @@ Phone number : 9876543210
 Brand        : Samsung
 ```
 
-### Task 47 (23-12 session, Task 1) - `java task47.Task47Main` (input typed: 104 / Rohit Sharma / 9876501234 / Nokia)
+### Task 44 (23-12 session, Task 1) - `java task44.Task44Main` (input typed: 104 / Rohit Sharma / 9876501234 / Nokia)
 
 ```
 Employee 1: created with the non-parameterized constructor, which creates its own Phone
@@ -1398,7 +1398,7 @@ Phone model  : Realme
 toString()    : Employee[id=103, name=Mandakini Manjal, Phone[number=9876543210, model=Realme]]
 ```
 
-### Task 48 (23-12 session, Task 2) - `java task48.Task48Main` (input typed: MH12XY9876 / Maruti Swift / 800000 / Petrol / 106.5 / MRF / 15 / Tubeless / 4)
+### Task 45 (23-12 session, Task 2) - `java task45.Task45Main` (input typed: MH12XY9876 / Maruti Swift / 800000 / Petrol / 106.5 / MRF / 15 / Tubeless / 4)
 
 ```
 Car 1: created with the non-parameterized constructor, which creates its own Fuel and Tyre

@@ -7,30 +7,27 @@ public class Task22Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        MatrixMultiply firstPair = new MatrixMultiply();
-        firstPair.showHeading("Matrices 1: created with the non-parameterized constructor");
-        firstPair.accept(sc);
-        firstPair.showHeading("Matrices 1 details:");
-        firstPair.showFirst();
-        firstPair.showSecond();
-        firstPair.showProduct();
+        CountVowels firstString = new CountVowels();
+        firstString.showHeading("String 1: created with the non-parameterized constructor");
+        firstString.accept(sc);
+        firstString.showHeading("String 1 details:");
+        firstString.show();
+        firstString.showCount("String 1 vowel count: ");
 
-        MatrixMultiply secondPair = new MatrixMultiply(new int[][] {{1, 2, 3}, {4, 5, 6}}, new int[][] {{7, 8}, {9, 10}, {11, 12}});
-        secondPair.showHeading("Matrices 2: created with the parameterized constructor");
-        secondPair.showHeading("Matrices 2 details:");
-        secondPair.showFirst();
-        secondPair.showSecond();
-        secondPair.showProduct();
+        CountVowels secondString = new CountVowels("Java is a Object Oriented Programming Language!!!");
+        secondString.showHeading("String 2: created with the parameterized constructor");
+        secondString.showHeading("String 2 details:");
+        secondString.show();
+        secondString.showCount("String 2 vowel count: ");
 
-        MatrixMultiply thirdPair = new MatrixMultiply(new int[][] {{1, 2, 3}, {4, 5, 6}}, new int[][] {{7, 8}, {9, 10}});
-        thirdPair.showHeading("Matrices 3: sizes that do not match");
-        thirdPair.showFirst();
-        thirdPair.showSecond();
-        thirdPair.showProduct();
+        CountVowels noVowelString = new CountVowels("Rhythm");
+        noVowelString.showHeading("String 3: a string with no vowels");
+        noVowelString.show();
+        noVowelString.showCount("String 3 vowel count: ");
 
-        MatrixMultiply emptyPair = new MatrixMultiply();
-        emptyPair.showHeading("Matrices 4: empty matrices");
-        emptyPair.showProduct();
+        CountVowels emptyString = new CountVowels();
+        emptyString.showHeading("String 4: empty string");
+        emptyString.showCount("String 4 vowel count: ");
 
         sc.close();
     }

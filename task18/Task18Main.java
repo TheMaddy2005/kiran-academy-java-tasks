@@ -7,22 +7,29 @@ public class Task18Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        RightToLeft firstArray = new RightToLeft();
+        ArrayReverse firstArray = new ArrayReverse();
         firstArray.showHeading("Array 1: created with the non-parameterized constructor");
         firstArray.accept(sc);
-        firstArray.showHeading("Array 1 details:");
+        firstArray.showHeading("Array 1 before reverse:");
         firstArray.show();
-        firstArray.showRightToLeft("Array 1 printed from right to left:");
+        firstArray.reverse();
+        firstArray.showHeading("Array 1 after reverse:");
+        firstArray.show();
 
-        RightToLeft secondArray = new RightToLeft(new int[] {5, 4, 6, 3, 2, 0, 1});
+        ArrayReverse secondArray = new ArrayReverse(new int[] {4, 5, 6, 7, 0, 1, 2, 3});
         secondArray.showHeading("Array 2: created with the parameterized constructor");
-        secondArray.showHeading("Array 2 details:");
+        secondArray.showHeading("Array 2 before reverse:");
         secondArray.show();
-        secondArray.showRightToLeft("Array 2 printed from right to left:");
+        secondArray.reverse();
+        secondArray.showHeading("Array 2 after reverse:");
+        secondArray.show();
 
-        RightToLeft emptyArray = new RightToLeft();
-        emptyArray.showHeading("Array 3: empty array");
-        emptyArray.showRightToLeft("Array 3 printed from right to left:");
+        ArrayReverse emptyArray = new ArrayReverse();
+        emptyArray.showHeading("Array 3: empty array before reverse:");
+        emptyArray.show();
+        emptyArray.reverse();
+        emptyArray.showHeading("Array 3: empty array after reverse:");
+        emptyArray.show();
 
         sc.close();
     }

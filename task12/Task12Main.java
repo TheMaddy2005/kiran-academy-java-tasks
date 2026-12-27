@@ -7,28 +7,22 @@ public class Task12Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        SecondLargest firstArray = new SecondLargest();
+        EvenOddCount firstArray = new EvenOddCount();
         firstArray.showHeading("Array 1: created with the non-parameterized constructor");
         firstArray.accept(sc);
         firstArray.showHeading("Array 1 details:");
         firstArray.show();
-        firstArray.showSecondLargest();
+        firstArray.showCounts("Array 1 even and odd count:");
 
-        SecondLargest secondArray = new SecondLargest(new int[] {45, 12, 45, 88, 3});
+        EvenOddCount secondArray = new EvenOddCount(new int[] {12, 7, 8, 15, 20, 33});
         secondArray.showHeading("Array 2: created with the parameterized constructor");
         secondArray.showHeading("Array 2 details:");
         secondArray.show();
-        secondArray.showSecondLargest();
+        secondArray.showCounts("Array 2 even and odd count:");
 
-        SecondLargest duplicateArray = new SecondLargest(new int[] {7, 7});
-        duplicateArray.showHeading("Array 3: only one distinct number");
-        duplicateArray.show();
-        duplicateArray.showSecondLargest();
-
-        SecondLargest emptyArray = new SecondLargest();
-        emptyArray.showHeading("Array 4: empty array");
-        emptyArray.show();
-        emptyArray.showSecondLargest();
+        EvenOddCount emptyArray = new EvenOddCount();
+        emptyArray.showHeading("Array 3: empty array");
+        emptyArray.showCounts("Array 3 even and odd count:");
 
         sc.close();
     }

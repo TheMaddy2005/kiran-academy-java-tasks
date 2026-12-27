@@ -7,27 +7,27 @@ public class Task36Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        RemoveDigits firstString = new RemoveDigits();
+        Pangram firstString = new Pangram();
         firstString.showHeading("String 1: created with the non-parameterized constructor");
         firstString.accept(sc);
         firstString.showHeading("String 1 details:");
         firstString.show();
-        firstString.showWithoutDigits("String 1 without digits: ");
+        firstString.showResult("String 1: ");
 
-        RemoveDigits secondString = new RemoveDigits("Java17isFun");
+        Pangram secondString = new Pangram("The quick brown fox jumps over the lazy dog.");
         secondString.showHeading("String 2: created with the parameterized constructor");
         secondString.showHeading("String 2 details:");
         secondString.show();
-        secondString.showWithoutDigits("String 2 without digits: ");
+        secondString.showResult("String 2: ");
 
-        RemoveDigits noDigitString = new RemoveDigits("NoDigitsHere");
-        noDigitString.showHeading("String 3: a string with no digits");
-        noDigitString.show();
-        noDigitString.showWithoutDigits("String 3 without digits: ");
+        Pangram thirdString = new Pangram("The quick brown fox jumps over the dog.");
+        thirdString.showHeading("String 3: a sentence that is not a pangram");
+        thirdString.show();
+        thirdString.showResult("String 3: ");
 
-        RemoveDigits emptyString = new RemoveDigits();
+        Pangram emptyString = new Pangram();
         emptyString.showHeading("String 4: empty string");
-        emptyString.showWithoutDigits("String 4 without digits: ");
+        emptyString.showResult("String 4: ");
 
         sc.close();
     }

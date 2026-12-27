@@ -7,24 +7,28 @@ public class Task10Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        NumberArray firstArray = new NumberArray();
+        SecondSmallest firstArray = new SecondSmallest();
         firstArray.showHeading("Array 1: created with the non-parameterized constructor");
         firstArray.accept(sc);
         firstArray.showHeading("Array 1 details:");
         firstArray.show();
-        firstArray.showHeading("Array 1 numbers divisible by 3 and 5:");
-        firstArray.showDivisibleByThreeAndFive();
+        firstArray.showSecondSmallest();
 
-        NumberArray secondArray = new NumberArray(new int[] {15, 9, 10, 30, 45, 7, 60});
+        SecondSmallest secondArray = new SecondSmallest(new int[] {45, 12, 45, 88, 3});
         secondArray.showHeading("Array 2: created with the parameterized constructor");
         secondArray.showHeading("Array 2 details:");
         secondArray.show();
-        secondArray.showHeading("Array 2 numbers divisible by 3 and 5:");
-        secondArray.showDivisibleByThreeAndFive();
+        secondArray.showSecondSmallest();
 
-        NumberArray emptyArray = new NumberArray();
-        emptyArray.showHeading("Array 3: empty array");
-        emptyArray.showDivisibleByThreeAndFive();
+        SecondSmallest duplicateArray = new SecondSmallest(new int[] {7, 7});
+        duplicateArray.showHeading("Array 3: only one distinct number");
+        duplicateArray.show();
+        duplicateArray.showSecondSmallest();
+
+        SecondSmallest emptyArray = new SecondSmallest();
+        emptyArray.showHeading("Array 4: empty array");
+        emptyArray.show();
+        emptyArray.showSecondSmallest();
 
         sc.close();
     }

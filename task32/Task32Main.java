@@ -7,27 +7,27 @@ public class Task32Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        ReverseSentence firstString = new ReverseSentence();
+        CountDigits firstString = new CountDigits();
         firstString.showHeading("String 1: created with the non-parameterized constructor");
         firstString.accept(sc);
         firstString.showHeading("String 1 details:");
         firstString.show();
-        firstString.showReversedSentence("String 1 with the words reversed: ");
+        firstString.showCount("String 1 digit count: ");
 
-        ReverseSentence secondString = new ReverseSentence("Java is easy");
+        CountDigits secondString = new CountDigits("Order 2026 has 12 items");
         secondString.showHeading("String 2: created with the parameterized constructor");
         secondString.showHeading("String 2 details:");
         secondString.show();
-        secondString.showReversedSentence("String 2 with the words reversed: ");
+        secondString.showCount("String 2 digit count: ");
 
-        ReverseSentence spacedString = new ReverseSentence("Java  is   easy");
-        spacedString.showHeading("String 3: a sentence with more than one space");
-        spacedString.show();
-        spacedString.showReversedSentence("String 3 with the words reversed: ");
+        CountDigits noDigitString = new CountDigits("Was It a car or a cat I saw");
+        noDigitString.showHeading("String 3: a string with no digits");
+        noDigitString.show();
+        noDigitString.showCount("String 3 digit count: ");
 
-        ReverseSentence emptyString = new ReverseSentence();
+        CountDigits emptyString = new CountDigits();
         emptyString.showHeading("String 4: empty string");
-        emptyString.showReversedSentence("String 4 with the words reversed: ");
+        emptyString.showCount("String 4 digit count: ");
 
         sc.close();
     }

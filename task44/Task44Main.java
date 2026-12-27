@@ -7,16 +7,16 @@ public class Task44Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        Building firstBuilding = new Building();
-        firstBuilding.showHeading("Building 1: created with the non-parameterized constructor, which creates its own Lift");
-        firstBuilding.accept(sc);
-        firstBuilding.showHeading("Building 1 details:");
-        firstBuilding.show();
+        Employee firstEmployee = new Employee();
+        firstEmployee.showHeading("Employee 1: created with the non-parameterized constructor, which creates its own Phone");
+        firstEmployee.accept(sc);
+        firstEmployee.showHeading("Employee 1 details:");
+        firstEmployee.show();
 
-        Building secondBuilding = new Building("Kiran Arcade", 7, new Lift(2, 8, 4));
-        secondBuilding.showHeading("Building 2: created with the parameterized constructor and a Lift passed in");
-        secondBuilding.showHeading("Building 2 details:");
-        secondBuilding.show();
+        Employee secondEmployee = new Employee(103, "Mandakini Manjal", new Phone("9876543210", "Realme"));
+        secondEmployee.showHeading("Employee 2: created with the parameterized constructor and a Phone passed in");
+        secondEmployee.showHeading("Employee 2 details:");
+        secondEmployee.show();
 
         sc.close();
     }

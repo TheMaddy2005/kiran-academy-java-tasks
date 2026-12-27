@@ -7,22 +7,27 @@ public class Task28Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        LowerCase firstString = new LowerCase();
+        ReverseEachWord firstString = new ReverseEachWord();
         firstString.showHeading("String 1: created with the non-parameterized constructor");
         firstString.accept(sc);
         firstString.showHeading("String 1 details:");
         firstString.show();
-        firstString.showLower("String 1 in lower case: ");
+        firstString.showReversedWords("String 1 with each word reversed: ");
 
-        LowerCase secondString = new LowerCase("ORANGE is A Fruit or a Color");
+        ReverseEachWord secondString = new ReverseEachWord("Java is easy");
         secondString.showHeading("String 2: created with the parameterized constructor");
         secondString.showHeading("String 2 details:");
         secondString.show();
-        secondString.showLower("String 2 in lower case: ");
+        secondString.showReversedWords("String 2 with each word reversed: ");
 
-        LowerCase emptyString = new LowerCase();
-        emptyString.showHeading("String 3: empty string");
-        emptyString.showLower("String 3 in lower case: ");
+        ReverseEachWord spacedString = new ReverseEachWord("Java  is   easy");
+        spacedString.showHeading("String 3: a sentence with more than one space");
+        spacedString.show();
+        spacedString.showReversedWords("String 3 with each word reversed: ");
+
+        ReverseEachWord emptyString = new ReverseEachWord();
+        emptyString.showHeading("String 4: empty string");
+        emptyString.showReversedWords("String 4 with each word reversed: ");
 
         sc.close();
     }

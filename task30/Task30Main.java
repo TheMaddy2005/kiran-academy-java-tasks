@@ -7,22 +7,27 @@ public class Task30Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        TitleCase firstString = new TitleCase();
+        RemoveSpaces firstString = new RemoveSpaces();
         firstString.showHeading("String 1: created with the non-parameterized constructor");
         firstString.accept(sc);
         firstString.showHeading("String 1 details:");
         firstString.show();
-        firstString.showTitle("String 1 in title case: ");
+        firstString.showWithoutSpaces("String 1 without spaces: ");
 
-        TitleCase secondString = new TitleCase("ORANGE is A Fruit or a Color");
+        RemoveSpaces secondString = new RemoveSpaces("Was It a car or a cat I saw");
         secondString.showHeading("String 2: created with the parameterized constructor");
         secondString.showHeading("String 2 details:");
         secondString.show();
-        secondString.showTitle("String 2 in title case: ");
+        secondString.showWithoutSpaces("String 2 without spaces: ");
 
-        TitleCase emptyString = new TitleCase();
-        emptyString.showHeading("String 3: empty string");
-        emptyString.showTitle("String 3 in title case: ");
+        RemoveSpaces noSpaceString = new RemoveSpaces("NoSpacesHere");
+        noSpaceString.showHeading("String 3: a string with no spaces");
+        noSpaceString.show();
+        noSpaceString.showWithoutSpaces("String 3 without spaces: ");
+
+        RemoveSpaces emptyString = new RemoveSpaces();
+        emptyString.showHeading("String 4: empty string");
+        emptyString.showWithoutSpaces("String 4 without spaces: ");
 
         sc.close();
     }

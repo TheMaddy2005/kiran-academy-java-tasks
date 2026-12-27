@@ -7,27 +7,27 @@ public class Task33Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        RemoveSpaces firstString = new RemoveSpaces();
+        RemoveDigits firstString = new RemoveDigits();
         firstString.showHeading("String 1: created with the non-parameterized constructor");
         firstString.accept(sc);
         firstString.showHeading("String 1 details:");
         firstString.show();
-        firstString.showWithoutSpaces("String 1 without spaces: ");
+        firstString.showWithoutDigits("String 1 without digits: ");
 
-        RemoveSpaces secondString = new RemoveSpaces("Was It a car or a cat I saw");
+        RemoveDigits secondString = new RemoveDigits("Java17isFun");
         secondString.showHeading("String 2: created with the parameterized constructor");
         secondString.showHeading("String 2 details:");
         secondString.show();
-        secondString.showWithoutSpaces("String 2 without spaces: ");
+        secondString.showWithoutDigits("String 2 without digits: ");
 
-        RemoveSpaces noSpaceString = new RemoveSpaces("NoSpacesHere");
-        noSpaceString.showHeading("String 3: a string with no spaces");
-        noSpaceString.show();
-        noSpaceString.showWithoutSpaces("String 3 without spaces: ");
+        RemoveDigits noDigitString = new RemoveDigits("NoDigitsHere");
+        noDigitString.showHeading("String 3: a string with no digits");
+        noDigitString.show();
+        noDigitString.showWithoutDigits("String 3 without digits: ");
 
-        RemoveSpaces emptyString = new RemoveSpaces();
+        RemoveDigits emptyString = new RemoveDigits();
         emptyString.showHeading("String 4: empty string");
-        emptyString.showWithoutSpaces("String 4 without spaces: ");
+        emptyString.showWithoutDigits("String 4 without digits: ");
 
         sc.close();
     }

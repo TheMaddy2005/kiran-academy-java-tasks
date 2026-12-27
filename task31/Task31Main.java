@@ -7,27 +7,27 @@ public class Task31Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        ReverseEachWord firstString = new ReverseEachWord();
+        RemoveSpecialSymbols firstString = new RemoveSpecialSymbols();
         firstString.showHeading("String 1: created with the non-parameterized constructor");
         firstString.accept(sc);
         firstString.showHeading("String 1 details:");
         firstString.show();
-        firstString.showReversedWords("String 1 with each word reversed: ");
+        firstString.showWithoutSymbols("String 1 without special symbols: ");
 
-        ReverseEachWord secondString = new ReverseEachWord("Java is easy");
+        RemoveSpecialSymbols secondString = new RemoveSpecialSymbols("Was It a car, or a cat I saw?");
         secondString.showHeading("String 2: created with the parameterized constructor");
         secondString.showHeading("String 2 details:");
         secondString.show();
-        secondString.showReversedWords("String 2 with each word reversed: ");
+        secondString.showWithoutSymbols("String 2 without special symbols: ");
 
-        ReverseEachWord spacedString = new ReverseEachWord("Java  is   easy");
-        spacedString.showHeading("String 3: a sentence with more than one space");
-        spacedString.show();
-        spacedString.showReversedWords("String 3 with each word reversed: ");
+        RemoveSpecialSymbols symbolString = new RemoveSpecialSymbols("abc@123#xyz!");
+        symbolString.showHeading("String 3: a string with symbols and digits");
+        symbolString.show();
+        symbolString.showWithoutSymbols("String 3 without special symbols: ");
 
-        ReverseEachWord emptyString = new ReverseEachWord();
+        RemoveSpecialSymbols emptyString = new RemoveSpecialSymbols();
         emptyString.showHeading("String 4: empty string");
-        emptyString.showReversedWords("String 4 with each word reversed: ");
+        emptyString.showWithoutSymbols("String 4 without special symbols: ");
 
         sc.close();
     }

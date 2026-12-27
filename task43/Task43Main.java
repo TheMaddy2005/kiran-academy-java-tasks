@@ -7,17 +7,26 @@ public class Task43Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        Employee firstEmployee = new Employee();
-        firstEmployee.showHeading("Employee 1: created with the non-parameterized constructor, which creates its own Login");
-        firstEmployee.accept(sc);
-        firstEmployee.showHeading("Employee 1 details:");
-        firstEmployee.show();
+        CellPhone firstCellPhone = new CellPhone();
+        firstCellPhone.showHeading("CellPhone 1: created with the non-parameterized constructor");
+        firstCellPhone.accept(sc);
+        firstCellPhone.showHeading("CellPhone 1 details:");
+        firstCellPhone.show();
 
-        Employee secondEmployee = new Employee(101, "Mandakini Manjal", "Development",
-                new Login("mandakini", "Java@123", "2026-12-27"));
-        secondEmployee.showHeading("Employee 2: created with the parameterized constructor and a Login passed in");
-        secondEmployee.showHeading("Employee 2 details:");
-        secondEmployee.show();
+        SmartPhone firstSmartPhone = new SmartPhone("9876543210", "Samsung", "Android", 6.5);
+        firstSmartPhone.showHeading("SmartPhone 1: created with the parameterized constructor");
+        firstSmartPhone.showHeading("SmartPhone 1 details:");
+        firstSmartPhone.show();
+
+        LandLinePhone firstLandLinePhone = new LandLinePhone("02023456789", "Beetel", "214");
+        firstLandLinePhone.showHeading("LandLinePhone 1: created with the parameterized constructor");
+        firstLandLinePhone.showHeading("LandLinePhone 1 details:");
+        firstLandLinePhone.show();
+
+        Phone firstPhone = new Phone("9876543210", "Samsung");
+        firstPhone.showHeading("Phone 1: created with the parameterized constructor");
+        firstPhone.showHeading("Phone 1 details:");
+        firstPhone.show();
 
         sc.close();
     }

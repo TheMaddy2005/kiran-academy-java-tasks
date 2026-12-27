@@ -7,29 +7,27 @@ public class Task21Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        ArrayReverse firstArray = new ArrayReverse();
-        firstArray.showHeading("Array 1: created with the non-parameterized constructor");
-        firstArray.accept(sc);
-        firstArray.showHeading("Array 1 before reverse:");
-        firstArray.show();
-        firstArray.reverse();
-        firstArray.showHeading("Array 1 after reverse:");
-        firstArray.show();
+        PrintVowels firstString = new PrintVowels();
+        firstString.showHeading("String 1: created with the non-parameterized constructor");
+        firstString.accept(sc);
+        firstString.showHeading("String 1 details:");
+        firstString.show();
+        firstString.showVowels("String 1 vowels: ");
 
-        ArrayReverse secondArray = new ArrayReverse(new int[] {4, 5, 6, 7, 0, 1, 2, 3});
-        secondArray.showHeading("Array 2: created with the parameterized constructor");
-        secondArray.showHeading("Array 2 before reverse:");
-        secondArray.show();
-        secondArray.reverse();
-        secondArray.showHeading("Array 2 after reverse:");
-        secondArray.show();
+        PrintVowels secondString = new PrintVowels("Radha");
+        secondString.showHeading("String 2: created with the parameterized constructor");
+        secondString.showHeading("String 2 details:");
+        secondString.show();
+        secondString.showVowels("String 2 vowels: ");
 
-        ArrayReverse emptyArray = new ArrayReverse();
-        emptyArray.showHeading("Array 3: empty array before reverse:");
-        emptyArray.show();
-        emptyArray.reverse();
-        emptyArray.showHeading("Array 3: empty array after reverse:");
-        emptyArray.show();
+        PrintVowels noVowelString = new PrintVowels("Rhythm");
+        noVowelString.showHeading("String 3: a string with no vowels");
+        noVowelString.show();
+        noVowelString.showVowels("String 3 vowels: ");
+
+        PrintVowels emptyString = new PrintVowels();
+        emptyString.showHeading("String 4: empty string");
+        emptyString.showVowels("String 4 vowels: ");
 
         sc.close();
     }

@@ -1,20 +1,30 @@
 package task4;
 
+import java.util.Scanner;
+
 public class Task4Main {
 
     public static void main(String[] args) {
-        Counter.showHeading("Before creating any object:");
-        Counter.showCount();
+        Scanner sc = new Scanner(System.in);
 
-        Counter firstCounter = new Counter();
-        Counter.showHeading("After creating 1 object:");
-        Counter.showCount();
+        Book firstBook = new Book();
+        firstBook.showHeading("Book 1: created with the non-parameterized constructor");
+        firstBook.accept(sc);
+        firstBook.showHeading("Book 1 details:");
+        firstBook.show();
 
-        Counter secondCounter = new Counter();
-        Counter thirdCounter = new Counter();
-        Counter.showHeading("After creating 3 objects:");
-        Counter.showCount();
+        Book secondBook = new Book("Let Us Java", "Yashavant Kanetkar");
+        secondBook.showHeading("Book 2: created with the constructor that takes title and author");
+        secondBook.showHeading("Book 2 details:");
+        secondBook.show();
 
-        Counter.showTotal();
+        Book thirdBook = new Book("Effective Java", "Joshua Bloch", 3500.00);
+        thirdBook.showHeading("Book 3: created with the constructor that takes title, author and price");
+        thirdBook.showHeading("Book 3 details:");
+        thirdBook.show();
+
+        thirdBook.showTitle("Reading one property with a getter: ");
+
+        sc.close();
     }
 }
