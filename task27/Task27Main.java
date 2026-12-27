@@ -7,22 +7,16 @@ public class Task27Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        TitleCase firstString = new TitleCase();
-        firstString.showHeading("String 1: created with the non-parameterized constructor");
-        firstString.accept(sc);
-        firstString.showHeading("String 1 details:");
-        firstString.show();
-        firstString.showTitle("String 1 in title case: ");
+        Employee firstEmployee = new Employee();
+        firstEmployee.showHeading("Employee 1: created with the non-parameterized constructor, which creates its own Laptop");
+        firstEmployee.accept(sc);
+        firstEmployee.showHeading("Employee 1 details:");
+        firstEmployee.show();
 
-        TitleCase secondString = new TitleCase("ORANGE is A Fruit or a Color");
-        secondString.showHeading("String 2: created with the parameterized constructor");
-        secondString.showHeading("String 2 details:");
-        secondString.show();
-        secondString.showTitle("String 2 in title case: ");
-
-        TitleCase emptyString = new TitleCase();
-        emptyString.showHeading("String 3: empty string");
-        emptyString.showTitle("String 3 in title case: ");
+        Employee secondEmployee = new Employee(102, "Mandakini Manjal", new Laptop("Dell", 16, 62000.00));
+        secondEmployee.showHeading("Employee 2: created with the parameterized constructor and a Laptop passed in");
+        secondEmployee.showHeading("Employee 2 details:");
+        secondEmployee.show();
 
         sc.close();
     }

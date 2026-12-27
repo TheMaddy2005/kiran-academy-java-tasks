@@ -7,22 +7,24 @@ public class Task12Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        EvenOddCount firstArray = new EvenOddCount();
+        FromPosition firstArray = new FromPosition();
         firstArray.showHeading("Array 1: created with the non-parameterized constructor");
         firstArray.accept(sc);
         firstArray.showHeading("Array 1 details:");
         firstArray.show();
-        firstArray.showCounts("Array 1 even and odd count:");
+        firstArray.showFromPosition(3, "Array 1 printed from the 3rd position:");
 
-        EvenOddCount secondArray = new EvenOddCount(new int[] {12, 7, 8, 15, 20, 33});
+        FromPosition secondArray = new FromPosition(new int[] {0, 1, 2, 3, 4, 5, 6});
         secondArray.showHeading("Array 2: created with the parameterized constructor");
         secondArray.showHeading("Array 2 details:");
         secondArray.show();
-        secondArray.showCounts("Array 2 even and odd count:");
+        secondArray.showFromPosition(5, "Array 2 printed from the 5th position:");
+        secondArray.showFromPosition(1, "Array 2 printed from the 1st position:");
+        secondArray.showFromPosition(9, "Array 2 printed from the 9th position:");
 
-        EvenOddCount emptyArray = new EvenOddCount();
+        FromPosition emptyArray = new FromPosition();
         emptyArray.showHeading("Array 3: empty array");
-        emptyArray.showCounts("Array 3 even and odd count:");
+        emptyArray.showFromPosition(2, "Array 3 printed from the 2nd position:");
 
         sc.close();
     }

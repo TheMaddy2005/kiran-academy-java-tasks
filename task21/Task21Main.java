@@ -7,27 +7,27 @@ public class Task21Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        PrintVowels firstString = new PrintVowels();
+        Pangram firstString = new Pangram();
         firstString.showHeading("String 1: created with the non-parameterized constructor");
         firstString.accept(sc);
         firstString.showHeading("String 1 details:");
         firstString.show();
-        firstString.showVowels("String 1 vowels: ");
+        firstString.showResult("String 1: ");
 
-        PrintVowels secondString = new PrintVowels("Radha");
+        Pangram secondString = new Pangram("The quick brown fox jumps over the lazy dog.");
         secondString.showHeading("String 2: created with the parameterized constructor");
         secondString.showHeading("String 2 details:");
         secondString.show();
-        secondString.showVowels("String 2 vowels: ");
+        secondString.showResult("String 2: ");
 
-        PrintVowels noVowelString = new PrintVowels("Rhythm");
-        noVowelString.showHeading("String 3: a string with no vowels");
-        noVowelString.show();
-        noVowelString.showVowels("String 3 vowels: ");
+        Pangram thirdString = new Pangram("The quick brown fox jumps over the dog.");
+        thirdString.showHeading("String 3: a sentence that is not a pangram");
+        thirdString.show();
+        thirdString.showResult("String 3: ");
 
-        PrintVowels emptyString = new PrintVowels();
+        Pangram emptyString = new Pangram();
         emptyString.showHeading("String 4: empty string");
-        emptyString.showVowels("String 4 vowels: ");
+        emptyString.showResult("String 4: ");
 
         sc.close();
     }

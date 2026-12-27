@@ -7,24 +7,22 @@ public class Task16Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        FromPosition firstArray = new FromPosition();
-        firstArray.showHeading("Array 1: created with the non-parameterized constructor");
-        firstArray.accept(sc);
-        firstArray.showHeading("Array 1 details:");
-        firstArray.show();
-        firstArray.showFromPosition(3, "Array 1 printed from the 3rd position:");
+        TitleCase firstString = new TitleCase();
+        firstString.showHeading("String 1: created with the non-parameterized constructor");
+        firstString.accept(sc);
+        firstString.showHeading("String 1 details:");
+        firstString.show();
+        firstString.showTitle("String 1 in title case: ");
 
-        FromPosition secondArray = new FromPosition(new int[] {0, 1, 2, 3, 4, 5, 6});
-        secondArray.showHeading("Array 2: created with the parameterized constructor");
-        secondArray.showHeading("Array 2 details:");
-        secondArray.show();
-        secondArray.showFromPosition(5, "Array 2 printed from the 5th position:");
-        secondArray.showFromPosition(1, "Array 2 printed from the 1st position:");
-        secondArray.showFromPosition(9, "Array 2 printed from the 9th position:");
+        TitleCase secondString = new TitleCase("ORANGE is A Fruit or a Color");
+        secondString.showHeading("String 2: created with the parameterized constructor");
+        secondString.showHeading("String 2 details:");
+        secondString.show();
+        secondString.showTitle("String 2 in title case: ");
 
-        FromPosition emptyArray = new FromPosition();
-        emptyArray.showHeading("Array 3: empty array");
-        emptyArray.showFromPosition(2, "Array 3 printed from the 2nd position:");
+        TitleCase emptyString = new TitleCase();
+        emptyString.showHeading("String 3: empty string");
+        emptyString.showTitle("String 3 in title case: ");
 
         sc.close();
     }

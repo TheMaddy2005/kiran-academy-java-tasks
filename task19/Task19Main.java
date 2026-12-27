@@ -7,30 +7,27 @@ public class Task19Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        MatrixMultiply firstPair = new MatrixMultiply();
-        firstPair.showHeading("Matrices 1: created with the non-parameterized constructor");
-        firstPair.accept(sc);
-        firstPair.showHeading("Matrices 1 details:");
-        firstPair.showFirst();
-        firstPair.showSecond();
-        firstPair.showProduct();
+        RemoveSpaces firstString = new RemoveSpaces();
+        firstString.showHeading("String 1: created with the non-parameterized constructor");
+        firstString.accept(sc);
+        firstString.showHeading("String 1 details:");
+        firstString.show();
+        firstString.showWithoutSpaces("String 1 without spaces: ");
 
-        MatrixMultiply secondPair = new MatrixMultiply(new int[][] {{1, 2, 3}, {4, 5, 6}}, new int[][] {{7, 8}, {9, 10}, {11, 12}});
-        secondPair.showHeading("Matrices 2: created with the parameterized constructor");
-        secondPair.showHeading("Matrices 2 details:");
-        secondPair.showFirst();
-        secondPair.showSecond();
-        secondPair.showProduct();
+        RemoveSpaces secondString = new RemoveSpaces("Was It a car or a cat I saw");
+        secondString.showHeading("String 2: created with the parameterized constructor");
+        secondString.showHeading("String 2 details:");
+        secondString.show();
+        secondString.showWithoutSpaces("String 2 without spaces: ");
 
-        MatrixMultiply thirdPair = new MatrixMultiply(new int[][] {{1, 2, 3}, {4, 5, 6}}, new int[][] {{7, 8}, {9, 10}});
-        thirdPair.showHeading("Matrices 3: sizes that do not match");
-        thirdPair.showFirst();
-        thirdPair.showSecond();
-        thirdPair.showProduct();
+        RemoveSpaces noSpaceString = new RemoveSpaces("NoSpacesHere");
+        noSpaceString.showHeading("String 3: a string with no spaces");
+        noSpaceString.show();
+        noSpaceString.showWithoutSpaces("String 3 without spaces: ");
 
-        MatrixMultiply emptyPair = new MatrixMultiply();
-        emptyPair.showHeading("Matrices 4: empty matrices");
-        emptyPair.showProduct();
+        RemoveSpaces emptyString = new RemoveSpaces();
+        emptyString.showHeading("String 4: empty string");
+        emptyString.showWithoutSpaces("String 4 without spaces: ");
 
         sc.close();
     }

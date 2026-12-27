@@ -7,27 +7,26 @@ public class Task28Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        ReverseEachWord firstString = new ReverseEachWord();
-        firstString.showHeading("String 1: created with the non-parameterized constructor");
-        firstString.accept(sc);
-        firstString.showHeading("String 1 details:");
-        firstString.show();
-        firstString.showReversedWords("String 1 with each word reversed: ");
+        CellPhone firstCellPhone = new CellPhone();
+        firstCellPhone.showHeading("CellPhone 1: created with the non-parameterized constructor");
+        firstCellPhone.accept(sc);
+        firstCellPhone.showHeading("CellPhone 1 details:");
+        firstCellPhone.show();
 
-        ReverseEachWord secondString = new ReverseEachWord("Java is easy");
-        secondString.showHeading("String 2: created with the parameterized constructor");
-        secondString.showHeading("String 2 details:");
-        secondString.show();
-        secondString.showReversedWords("String 2 with each word reversed: ");
+        SmartPhone firstSmartPhone = new SmartPhone("9876543210", "Samsung", "Android", 6.5);
+        firstSmartPhone.showHeading("SmartPhone 1: created with the parameterized constructor");
+        firstSmartPhone.showHeading("SmartPhone 1 details:");
+        firstSmartPhone.show();
 
-        ReverseEachWord spacedString = new ReverseEachWord("Java  is   easy");
-        spacedString.showHeading("String 3: a sentence with more than one space");
-        spacedString.show();
-        spacedString.showReversedWords("String 3 with each word reversed: ");
+        LandLinePhone firstLandLinePhone = new LandLinePhone("02023456789", "Beetel", "214");
+        firstLandLinePhone.showHeading("LandLinePhone 1: created with the parameterized constructor");
+        firstLandLinePhone.showHeading("LandLinePhone 1 details:");
+        firstLandLinePhone.show();
 
-        ReverseEachWord emptyString = new ReverseEachWord();
-        emptyString.showHeading("String 4: empty string");
-        emptyString.showReversedWords("String 4 with each word reversed: ");
+        Phone firstPhone = new Phone("9876543210", "Samsung");
+        firstPhone.showHeading("Phone 1: created with the parameterized constructor");
+        firstPhone.showHeading("Phone 1 details:");
+        firstPhone.show();
 
         sc.close();
     }

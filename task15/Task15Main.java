@@ -7,22 +7,30 @@ public class Task15Main {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
-        RightToLeft firstArray = new RightToLeft();
-        firstArray.showHeading("Array 1: created with the non-parameterized constructor");
-        firstArray.accept(sc);
-        firstArray.showHeading("Array 1 details:");
-        firstArray.show();
-        firstArray.showRightToLeft("Array 1 printed from right to left:");
+        MatrixMultiply firstPair = new MatrixMultiply();
+        firstPair.showHeading("Matrices 1: created with the non-parameterized constructor");
+        firstPair.accept(sc);
+        firstPair.showHeading("Matrices 1 details:");
+        firstPair.showFirst();
+        firstPair.showSecond();
+        firstPair.showProduct();
 
-        RightToLeft secondArray = new RightToLeft(new int[] {5, 4, 6, 3, 2, 0, 1});
-        secondArray.showHeading("Array 2: created with the parameterized constructor");
-        secondArray.showHeading("Array 2 details:");
-        secondArray.show();
-        secondArray.showRightToLeft("Array 2 printed from right to left:");
+        MatrixMultiply secondPair = new MatrixMultiply(new int[][] {{1, 2, 3}, {4, 5, 6}}, new int[][] {{7, 8}, {9, 10}, {11, 12}});
+        secondPair.showHeading("Matrices 2: created with the parameterized constructor");
+        secondPair.showHeading("Matrices 2 details:");
+        secondPair.showFirst();
+        secondPair.showSecond();
+        secondPair.showProduct();
 
-        RightToLeft emptyArray = new RightToLeft();
-        emptyArray.showHeading("Array 3: empty array");
-        emptyArray.showRightToLeft("Array 3 printed from right to left:");
+        MatrixMultiply thirdPair = new MatrixMultiply(new int[][] {{1, 2, 3}, {4, 5, 6}}, new int[][] {{7, 8}, {9, 10}});
+        thirdPair.showHeading("Matrices 3: sizes that do not match");
+        thirdPair.showFirst();
+        thirdPair.showSecond();
+        thirdPair.showProduct();
+
+        MatrixMultiply emptyPair = new MatrixMultiply();
+        emptyPair.showHeading("Matrices 4: empty matrices");
+        emptyPair.showProduct();
 
         sc.close();
     }
