@@ -1,4 +1,4 @@
-# Kiran Academy - Java Class Tasks (4 to 22)
+# Kiran Academy - Java Class Tasks (4 to 34)
 
 ## Packages and files
 
@@ -23,12 +23,24 @@
 | 20. 14-12 session, Task 2: class `Netflix` with a 10-customer store, sorting and a menu | `task20` | `Netflix.java`, `NetflixManager.java`, `NetflixMain.java` |
 | 21. 14-12 session, Task 3: reverse the elements of an array | `task21` | `ArrayReverse.java`, `Task21Main.java` |
 | 22. 14-12 session, Task 4: multiplication of two 2D arrays | `task22` | `MatrixMultiply.java`, `Task22Main.java` |
+| 23. 16-12 session, method exercise 1: print a String | `task23` | `PrintString.java`, `Task23Main.java` |
+| 24. 16-12 session, method exercise 2: print the vowels of a String | `task24` | `PrintVowels.java`, `Task24Main.java` |
+| 25. 16-12 session, method exercise 3: count the vowels of a String | `task25` | `CountVowels.java`, `Task25Main.java` |
+| 26. 16-12 session, method exercise 4: print a String in reverse | `task26` | `ReverseString.java`, `Task26Main.java` |
+| 27. 16-12 session, method exercise 5: count the spaces in a String | `task27` | `CountSpaces.java`, `Task27Main.java` |
+| 28. 16-12 session, method exercise 6: convert a String into lower case | `task28` | `LowerCase.java`, `Task28Main.java` |
+| 29. 16-12 session, method exercise 7: convert a String into upper case | `task29` | `UpperCase.java`, `Task29Main.java` |
+| 30. 16-12 session, Task 1: convert a String into title case | `task30` | `TitleCase.java`, `Task30Main.java` |
+| 31. 16-12 session, Task 2: reverse each word in a sentence | `task31` | `ReverseEachWord.java`, `Task31Main.java` |
+| 32. 16-12 session, Task 3: reverse a sentence | `task32` | `ReverseSentence.java`, `Task32Main.java` |
+| 33. 16-12 session, Task 4: remove the spaces from a String | `task33` | `RemoveSpaces.java`, `Task33Main.java` |
+| 34. 16-12 session, Task 5: remove the special symbols from a String | `task34` | `RemoveSpecialSymbols.java`, `Task34Main.java` |
 
 Each task is its own package. The domain classes hold the fields, the
-constructors, the getters and setters, the validation, the array methods, the
-sample employees, the sorting, and the Netflix store with its menu, so all the
-work is in the class. The `...Main` class only creates the Scanner, creates the
-object, calls its methods and closes the Scanner.
+constructors, the getters and setters, the validation, the array and String
+methods, the sample employees, the sorting, and the Netflix store with its menu,
+so all the work is in the class. The `...Main` class only creates the Scanner,
+creates the object, calls its methods and closes the Scanner.
 
 ## How to compile and run
 
@@ -54,10 +66,22 @@ javac task19/*.java && java task19.Task19Main
 javac task20/*.java && java task20.NetflixMain
 javac task21/*.java && java task21.Task21Main
 javac task22/*.java && java task22.Task22Main
+javac task23/*.java && java task23.Task23Main
+javac task24/*.java && java task24.Task24Main
+javac task25/*.java && java task25.Task25Main
+javac task26/*.java && java task26.Task26Main
+javac task27/*.java && java task27.Task27Main
+javac task28/*.java && java task28.Task28Main
+javac task29/*.java && java task29.Task29Main
+javac task30/*.java && java task30.Task30Main
+javac task31/*.java && java task31.Task31Main
+javac task32/*.java && java task32.Task32Main
+javac task33/*.java && java task33.Task33Main
+javac task34/*.java && java task34.Task34Main
 ```
 
-The mains for tasks 5 to 19 and task 22 ask for input, so type the values and press
-Enter. `NetflixMain` is the menu, so enter a number from 1 to 6.
+Almost every main asks for input, so type the values and press Enter.
+`NetflixMain` is the menu, so enter a number from 1 to 6.
 
 ## Output
 
@@ -679,4 +703,282 @@ These matrices cannot be multiplied: both matrices must be non-empty and columns
 
 Matrices 4: empty matrices
 These matrices cannot be multiplied: both matrices must be non-empty and columns of A must equal rows of B.
+```
+
+### Task 23 (16-12 session, method exercise 1) - `java task23.Task23Main` (input typed: Hello Kiran Academy)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Hello Kiran Academy
+
+String 1 printed:
+Hello Kiran Academy
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: Kiran Academy Java
+
+String 2 printed:
+Kiran Academy Java
+
+String 3: empty string
+String 3 printed:
+none, the string is empty.
+```
+
+### Task 24 (16-12 session, method exercise 2) - `java task24.Task24Main` (input typed: Kiran Academy)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Kiran Academy
+
+String 1 vowels: iaAae
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: Radha
+
+String 2 vowels: aa
+
+String 3: a string with no vowels
+String: Rhythm
+
+String 3 vowels: none, the string has no vowels.
+
+String 4: empty string
+String 4 vowels: none, the string is empty.
+```
+
+### Task 25 (16-12 session, method exercise 3) - `java task25.Task25Main` (input typed: Kiran Academy)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Kiran Academy
+
+String 1 vowel count: 5
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: Java is a Object Oriented Programming Language!!!
+
+String 2 vowel count: 17
+
+String 3: a string with no vowels
+String: Rhythm
+
+String 3 vowel count: 0
+
+String 4: empty string
+String 4 vowel count: 0
+```
+
+### Task 26 (16-12 session, method exercise 4) - `java task26.Task26Main` (input typed: Java is easy)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Java is easy
+
+String 1 in reverse: ysae si avaJ
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: Radha
+
+String 2 in reverse: ahdaR
+
+String 3: empty string
+String 3 in reverse: none, the string is empty.
+```
+
+### Task 27 (16-12 session, method exercise 5) - `java task27.Task27Main` (input typed: Java is easy)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Java is easy
+
+String 1 space count: 2
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: Was It a car or a cat I saw
+
+String 2 space count: 8
+
+String 3: a string with no spaces
+String: NoSpacesHere
+
+String 3 space count: 0
+
+String 4: empty string
+String 4 space count: 0
+```
+
+### Task 28 (16-12 session, method exercise 6) - `java task28.Task28Main` (input typed: Orange is a Fruit)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Orange is a Fruit
+
+String 1 in lower case: orange is a fruit
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: ORANGE is A Fruit or a Color
+
+String 2 in lower case: orange is a fruit or a color
+
+String 3: empty string
+String 3 in lower case: none, the string is empty.
+```
+
+### Task 29 (16-12 session, method exercise 7) - `java task29.Task29Main` (input typed: Orange is a Fruit)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Orange is a Fruit
+
+String 1 in upper case: ORANGE IS A FRUIT
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: Orange is a Fruit
+
+String 2 in upper case: ORANGE IS A FRUIT
+
+String 3: empty string
+String 3 in upper case: none, the string is empty.
+```
+
+### Task 30 (16-12 session, Task 1) - `java task30.Task30Main` (input typed: java is easy)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: java is easy
+
+String 1 in title case: Java Is Easy
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: ORANGE is A Fruit or a Color
+
+String 2 in title case: Orange Is A Fruit Or A Color
+
+String 3: empty string
+String 3 in title case: none, the string is empty.
+```
+
+### Task 31 (16-12 session, Task 2) - `java task31.Task31Main` (input typed: Kiran Academy Java)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Kiran Academy Java
+
+String 1 with each word reversed: nariK ymedacA avaJ
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: Java is easy
+
+String 2 with each word reversed: avaJ si ysae
+
+String 3: a sentence with more than one space
+String: Java  is   easy
+
+String 3 with each word reversed: avaJ  si   ysae
+
+String 4: empty string
+String 4 with each word reversed: none, the string is empty.
+```
+
+### Task 32 (16-12 session, Task 3) - `java task32.Task32Main` (input typed: Kiran Academy Java)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Kiran Academy Java
+
+String 1 with the words reversed: Java Academy Kiran
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: Java is easy
+
+String 2 with the words reversed: easy is Java
+
+String 3: a sentence with more than one space
+String: Java  is   easy
+
+String 3 with the words reversed: easy is Java
+
+String 4: empty string
+String 4 with the words reversed: none, the string is empty.
+```
+
+### Task 33 (16-12 session, Task 4) - `java task33.Task33Main` (input typed: Java is easy)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Java is easy
+
+String 1 without spaces: Javaiseasy
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: Was It a car or a cat I saw
+
+String 2 without spaces: WasItacaroracatIsaw
+
+String 3: a string with no spaces
+String: NoSpacesHere
+
+String 3 without spaces: NoSpacesHere
+
+String 4: empty string
+String 4 without spaces: none, the string is empty.
+```
+
+### Task 34 (16-12 session, Task 5) - `java task34.Task34Main` (input typed: Java is easy!!!)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Java is easy!!!
+
+String 1 without special symbols: Java is easy
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: Was It a car, or a cat I saw?
+
+String 2 without special symbols: Was It a car or a cat I saw
+
+String 3: a string with symbols and digits
+String: abc@123#xyz!
+
+String 3 without special symbols: abc123xyz
+
+String 4: empty string
+String 4 without special symbols: none, the string is empty.
 ```
