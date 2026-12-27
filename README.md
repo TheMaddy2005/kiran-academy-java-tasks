@@ -1,8 +1,5 @@
 # Kiran Academy - Java Tasks and Practice Methods
 
-The real class tasks are numbered 1 to 30 and the practice method exercises 1 to 15,
-each in its own lowercase package, in the order of the class sessions.
-
 ## Tasks (1 to 30)
 
 ### Packages and files
