@@ -1,4 +1,4 @@
-# Kiran Academy - Java Class Tasks (4 to 34)
+# Kiran Academy - Java Class Tasks (4 to 42)
 
 ## Packages and files
 
@@ -35,12 +35,21 @@
 | 32. 16-12 session, Task 3: reverse a sentence | `task32` | `ReverseSentence.java`, `Task32Main.java` |
 | 33. 16-12 session, Task 4: remove the spaces from a String | `task33` | `RemoveSpaces.java`, `Task33Main.java` |
 | 34. 16-12 session, Task 5: remove the special symbols from a String | `task34` | `RemoveSpecialSymbols.java`, `Task34Main.java` |
+| 35. 17-12 session, Task 1: count the total number of digits in a String | `task35` | `CountDigits.java`, `Task35Main.java` |
+| 36. 17-12 session, Task 2: remove the digits from a String | `task36` | `RemoveDigits.java`, `Task36Main.java` |
+| 37. 17-12 session, Task 3: check whether a String is a palindrome | `task37` | `Palindrome.java`, `Task37Main.java` |
+| 38. 17-12 session, Task 4: check whether two Strings are anagrams | `task38` | `Anagram.java`, `Task38Main.java` |
+| 39. 17-12 session, Task 5: check whether a String is a pangram | `task39` | `Pangram.java`, `Task39Main.java` |
+| 40. 18-12 session, Task 1: class `Metal` and its subclass `Gold` | `task40` | `Metal.java`, `Gold.java`, `MetalMain.java` |
+| 41. 21-12 session, Task 1: class `Fuel` with the subclasses `Petrol` and `Diesel` | `task41` | `Fuel.java`, `Petrol.java`, `Diesel.java`, `FuelMain.java` |
+| 42. 21-12 session, Task 2: `Vehicle` with `Car`, `Bike`, `Truck`, `AutoRikshaw` and their electric subclasses | `task42` | `Vehicle.java`, `Car.java`, `Bike.java`, `Truck.java`, `AutoRikshaw.java`, `ElectricCar.java`, `ElectricBike.java`, `ElectricAutoRikshaw.java`, `VehicleMain.java` |
 
 Each task is its own package. The domain classes hold the fields, the
 constructors, the getters and setters, the validation, the array and String
-methods, the sample employees, the sorting, and the Netflix store with its menu,
-so all the work is in the class. The `...Main` class only creates the Scanner,
-creates the object, calls its methods and closes the Scanner.
+methods, the sample employees, the sorting, the inheritance and has-a
+relationships, and the Netflix store with its menu, so all the work is in the
+class. The `...Main` class only creates the Scanner, creates the object, calls
+its methods and closes the Scanner.
 
 ## How to compile and run
 
@@ -78,6 +87,14 @@ javac task31/*.java && java task31.Task31Main
 javac task32/*.java && java task32.Task32Main
 javac task33/*.java && java task33.Task33Main
 javac task34/*.java && java task34.Task34Main
+javac task35/*.java && java task35.Task35Main
+javac task36/*.java && java task36.Task36Main
+javac task37/*.java && java task37.Task37Main
+javac task38/*.java && java task38.Task38Main
+javac task39/*.java && java task39.Task39Main
+javac task40/*.java && java task40.MetalMain
+javac task41/*.java && java task41.FuelMain
+javac task42/*.java && java task42.VehicleMain
 ```
 
 Almost every main asks for input, so type the values and press Enter.
@@ -981,4 +998,258 @@ String 3 without special symbols: abc123xyz
 
 String 4: empty string
 String 4 without special symbols: none, the string is empty.
+```
+
+### Task 35 (17-12 session, Task 1) - `java task35.Task35Main` (input typed: Kiran 2026 batch 12)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Kiran 2026 batch 12
+
+String 1 digit count: 6
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: Order 2026 has 12 items
+
+String 2 digit count: 6
+
+String 3: a string with no digits
+String: Was It a car or a cat I saw
+
+String 3 digit count: 0
+
+String 4: empty string
+String 4 digit count: 0
+```
+
+### Task 36 (17-12 session, Task 2) - `java task36.Task36Main` (input typed: abc123def456)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: abc123def456
+
+String 1 without digits: abcdef
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: Java17isFun
+
+String 2 without digits: JavaisFun
+
+String 3: a string with no digits
+String: NoDigitsHere
+
+String 3 without digits: NoDigitsHere
+
+String 4: empty string
+String 4 without digits: none, the string is empty.
+```
+
+### Task 37 (17-12 session, Task 3) - `java task37.Task37Main` (input typed: Malayalam)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Malayalam
+
+String 1: palindrome
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: level
+
+String 2: palindrome
+
+String 3: a sentence
+String: Was it a car or a cat I saw?
+
+String 3: palindrome
+
+String 4: a word that is not a palindrome
+String: Java
+
+String 4: not a palindrome
+
+String 5: empty string
+String 5: cannot check, the string is empty.
+```
+
+### Task 38 (17-12 session, Task 4) - `java task38.Task38Main` (input typed: Listen / Silent)
+
+```
+Pair 1: created with the non-parameterized constructor
+Enter the first string: Enter the second string:
+Pair 1 details:
+First string  : Listen
+Second string : Silent
+
+Pair 1: anagram
+
+Pair 2: created with the parameterized constructor
+Pair 2 details:
+First string  : The Morse Code
+Second string : Here come dots
+
+Pair 2: anagram
+
+Pair 3: created with the parameterized constructor
+Pair 3 details:
+First string  : Statue of Liberty
+Second string : Built to stay free
+
+Pair 3: anagram
+
+Pair 4: the notes spelling, Horse instead of Morse
+First string  : The Horse Code
+Second string : Here come dots
+
+Pair 4: not an anagram
+
+Pair 5: empty strings
+Pair 5: cannot check, one of the strings is empty.
+```
+
+### Task 39 (17-12 session, Task 5) - `java task39.Task39Main` (input typed: Pack my box with five dozen liquor jugs.)
+
+```
+String 1: created with the non-parameterized constructor
+Enter a string:
+String 1 details:
+String: Pack my box with five dozen liquor jugs.
+
+String 1: pangram
+
+String 2: created with the parameterized constructor
+String 2 details:
+String: The quick brown fox jumps over the lazy dog.
+
+String 2: pangram
+
+String 3: a sentence that is not a pangram
+String: The quick brown fox jumps over the dog.
+
+String 3: not a pangram
+
+String 4: empty string
+String 4: cannot check, the string is empty.
+```
+
+### Task 40 (18-12 session, Task 1) - `java task40.MetalMain` (input typed: Gold / 22 / 6250 / Chain / 12.5)
+
+```
+Gold 1: created with the non-parameterized constructor
+Enter metal name: Enter purity: Enter rate per gram:
+Enter jewellery type: Enter weight in grams:
+Gold 1 details:
+Metal name    : Gold
+Purity        : 22.0
+Rate per gram : 6250.0
+Jewellery type : Chain
+Weight in grams: 12.5
+
+Gold 2: created with the parameterized constructor
+Gold 2 details:
+Metal name    : Gold
+Purity        : 22.0
+Rate per gram : 6250.0
+Jewellery type : Chain
+Weight in grams: 12.5
+
+Metal 1: created with the parameterized constructor
+Metal 1 details:
+Metal name    : Gold
+Purity        : 18.0
+Rate per gram : 5100.0
+```
+
+### Task 41 (21-12 session, Task 1) - `java task41.FuelMain` (input typed: Petrol / 106.5 / Kiran Pump / 91)
+
+```
+Petrol 1: created with the non-parameterized constructor
+Enter fuel name: Enter price per litre: Enter pump name: Enter octane rating:
+Petrol 1 details:
+Fuel name       : Petrol
+Price per litre : 106.5
+Pump name     : Kiran Pump
+Octane rating : 91
+
+Petrol 2: created with the parameterized constructor
+Petrol 2 details:
+Fuel name       : Petrol
+Price per litre : 106.5
+Pump name     : Kiran Pump
+Octane rating : 91
+
+Diesel 1: created with the parameterized constructor
+Diesel 1 details:
+Fuel name       : Diesel
+Price per litre : 94.2
+Pump name     : Kiran Pump
+Litres filled : 25.0
+
+Fuel 1: created with the parameterized constructor
+Fuel 1 details:
+Fuel name       : Petrol
+Price per litre : 106.5
+```
+
+### Task 42 (21-12 session, Task 2) - `java task42.VehicleMain` (input typed: MH12AB1234 / Tata Nexon EV / 1500000 / 4 / Electric / 40.5 / 350)
+
+```
+ElectricCar 1: created with the non-parameterized constructor
+Enter vehicle number: Enter brand: Enter price: Enter number of doors: Enter fuel type: Enter battery capacity in kWh: Enter range in km: ElectricCar 1 details:
+Vehicle number : MH12AB1234
+Brand          : Tata Nexon EV
+Price          : 1500000.0
+Number of doors: 4
+Fuel type      : Electric
+Battery kWh    : 40.5
+Range in km    : 350.0
+Car 1: created with the parameterized constructor
+Car 1 details:
+Vehicle number : MH12CD4321
+Brand          : Hyundai i20
+Price          : 850000.0
+Number of doors: 4
+Fuel type      : Petrol
+Bike 1: created with the parameterized constructor
+Bike 1 details:
+Vehicle number : MH12EF5678
+Brand          : Honda Shine
+Price          : 95000.0
+Engine cc      : 125
+Truck 1: created with the parameterized constructor
+Truck 1 details:
+Vehicle number : MH12GH9012
+Brand          : Tata 407
+Price          : 1200000.0
+Load capacity  : 2.5
+AutoRikshaw 1: created with the parameterized constructor
+AutoRikshaw 1 details:
+Vehicle number : MH12JK3456
+Brand          : Bajaj RE
+Price          : 250000.0
+Seating capacity: 3
+ElectricBike 1: created with the parameterized constructor
+ElectricBike 1 details:
+Vehicle number : MH12LM7890
+Brand          : Ola S1
+Price          : 130000.0
+Engine cc      : 0
+Battery kWh    : 4.0
+Range in km    : 130.0
+ElectricAutoRikshaw 1: created with the parameterized constructor
+ElectricAutoRikshaw 1 details:
+Vehicle number : MH12NP2345
+Brand          : Mahindra Treo
+Price          : 320000.0
+Seating capacity: 3
+Battery kWh    : 7.4
+Range in km    : 130.0
 ```
