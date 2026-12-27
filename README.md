@@ -1,4 +1,4 @@
-# Kiran Academy - Java Class Tasks (4 to 14)
+# Kiran Academy - Java Class Tasks (4 to 22)
 
 ## Packages and files
 
@@ -15,12 +15,20 @@
 | 12. 11-12 session, Task 1: method to find the 2nd largest number in an array | `task12` | `SecondLargest.java`, `Task12Main.java` |
 | 13. 11-12 session, Task 2: method to find the 2nd smallest number in an array | `task13` | `SecondSmallest.java`, `Task13Main.java` |
 | 14. 11-12 session, Task 3: class `Employee`, 5 employees sorted by salary and by age | `task14` | `Employee.java`, `EmployeeMain.java` |
+| 15. 14-12 session, 1D array method 1: count the even and odd elements of an array | `task15` | `EvenOddCount.java`, `Task15Main.java` |
+| 16. 14-12 session, 1D array method 2: copy one array into another array | `task16` | `ArrayCopy.java`, `Task16Main.java` |
+| 17. 14-12 session, 1D array method 4: print the array from left to right | `task17` | `LeftToRight.java`, `Task17Main.java` |
+| 18. 14-12 session, 1D array method 5: print the array from right to left | `task18` | `RightToLeft.java`, `Task18Main.java` |
+| 19. 14-12 session, Task 1: print the array from the k-th position | `task19` | `FromPosition.java`, `Task19Main.java` |
+| 20. 14-12 session, Task 2: class `Netflix` with a 10-customer store, sorting and a menu | `task20` | `Netflix.java`, `NetflixManager.java`, `NetflixMain.java` |
+| 21. 14-12 session, Task 3: reverse the elements of an array | `task21` | `ArrayReverse.java`, `Task21Main.java` |
+| 22. 14-12 session, Task 4: multiplication of two 2D arrays | `task22` | `MatrixMultiply.java`, `Task22Main.java` |
 
 Each task is its own package. The domain classes hold the fields, the
 constructors, the getters and setters, the validation, the array methods, the
-sample employees and the sorting, so all the work is in the class. The `...Main`
-class only creates the Scanner, creates the object, calls its methods and closes
-the Scanner.
+sample employees, the sorting, and the Netflix store with its menu, so all the
+work is in the class. The `...Main` class only creates the Scanner, creates the
+object, calls its methods and closes the Scanner.
 
 ## How to compile and run
 
@@ -38,9 +46,18 @@ javac task11/*.java && java task11.Task11Main
 javac task12/*.java && java task12.Task12Main
 javac task13/*.java && java task13.Task13Main
 javac task14/*.java && java task14.EmployeeMain
+javac task15/*.java && java task15.Task15Main
+javac task16/*.java && java task16.Task16Main
+javac task17/*.java && java task17.Task17Main
+javac task18/*.java && java task18.Task18Main
+javac task19/*.java && java task19.Task19Main
+javac task20/*.java && java task20.NetflixMain
+javac task21/*.java && java task21.Task21Main
+javac task22/*.java && java task22.Task22Main
 ```
 
-The mains for tasks 5 to 13 ask for input, so type the values and press Enter.
+The mains for tasks 5 to 19 and task 22 ask for input, so type the values and press
+Enter. `NetflixMain` is the menu, so enter a number from 1 to 6.
 
 ## Output
 
@@ -363,4 +380,303 @@ Employee 5:
 Employee name   : Sneha Patil
 Employee age    : 22
 Employee salary : 45000.0
+```
+
+### Task 15 (14-12 session, 1D array method 1) - `java task15.Task15Main` (input typed: 5 numbers - 12, 7, 8, 15, 20)
+
+```
+Array 1: created with the non-parameterized constructor
+Enter how many numbers: Enter number 1: Enter number 2: Enter number 3: Enter number 4: Enter number 5:
+Array 1 details:
+Numbers: 12 7 8 15 20
+
+Array 1 even and odd count:
+Even elements : 3
+Odd elements  : 2
+
+Array 2: created with the parameterized constructor
+Array 2 details:
+Numbers: 12 7 8 15 20 33
+
+Array 2 even and odd count:
+Even elements : 3
+Odd elements  : 3
+
+Array 3: empty array
+Array 3 even and odd count:
+Even elements : 0
+Odd elements  : 0
+```
+
+### Task 16 (14-12 session, 1D array method 2) - `java task16.Task16Main` (input typed: 5 numbers - 5, 4, 6, 3, 2)
+
+```
+Array 1: created with the non-parameterized constructor
+Enter how many numbers: Enter number 1: Enter number 2: Enter number 3: Enter number 4: Enter number 5:
+Array 1 details:
+Numbers: 5 4 6 3 2
+
+Array 1 copied into another array:
+Original : 5 4 6 3 2
+Copy     : 5 4 6 3 2
+Same array object: false
+
+Array 2: created with the parameterized constructor
+Array 2 details:
+Numbers: 5 4 6 3 2 0 1
+
+Array 2 copied into another array:
+Original : 5 4 6 3 2 0 1
+Copy     : 5 4 6 3 2 0 1
+Same array object: false
+
+Array 3: empty array
+Array 3 copied into another array:
+Original : none
+Copy     : none
+Same array object: false
+```
+
+### Task 17 (14-12 session, 1D array method 4) - `java task17.Task17Main` (input typed: 5 numbers - 5, 4, 6, 3, 2)
+
+```
+Array 1: created with the non-parameterized constructor
+Enter how many numbers: Enter number 1: Enter number 2: Enter number 3: Enter number 4: Enter number 5:
+Array 1 details:
+Numbers: 5 4 6 3 2
+
+Array 1 printed from left to right:
+Array: 5 4 6 3 2
+
+Array 2: created with the parameterized constructor
+Array 2 details:
+Numbers: 5 4 6 3 2 0 1
+
+Array 2 printed from left to right:
+Array: 5 4 6 3 2 0 1
+
+Array 3: empty array
+Array 3 printed from left to right:
+Array: none
+```
+
+### Task 18 (14-12 session, 1D array method 5) - `java task18.Task18Main` (input typed: 5 numbers - 5, 4, 6, 3, 2)
+
+```
+Array 1: created with the non-parameterized constructor
+Enter how many numbers: Enter number 1: Enter number 2: Enter number 3: Enter number 4: Enter number 5:
+Array 1 details:
+Numbers: 5 4 6 3 2
+
+Array 1 printed from right to left:
+Array: 2 3 6 4 5
+
+Array 2: created with the parameterized constructor
+Array 2 details:
+Numbers: 5 4 6 3 2 0 1
+
+Array 2 printed from right to left:
+Array: 1 0 2 3 6 4 5
+
+Array 3: empty array
+Array 3 printed from right to left:
+Array: none
+```
+
+### Task 19 (14-12 session, Task 1) - `java task19.Task19Main` (input typed: 5 numbers - 10, 20, 30, 40, 50)
+
+```
+Array 1: created with the non-parameterized constructor
+Enter how many numbers: Enter number 1: Enter number 2: Enter number 3: Enter number 4: Enter number 5:
+Array 1 details:
+Numbers: 10 20 30 40 50
+
+Array 1 printed from the 3rd position:
+Array: 30 40 50 10 20
+
+Array 2: created with the parameterized constructor
+Array 2 details:
+Numbers: 0 1 2 3 4 5 6
+
+Array 2 printed from the 5th position:
+Array: 4 5 6 0 1 2 3
+
+Array 2 printed from the 1st position:
+Array: 0 1 2 3 4 5 6
+
+Array 2 printed from the 9th position:
+Position 9 is out of range, enter 1 to 7.
+
+Array 3: empty array
+Array 3 printed from the 2nd position:
+Array is empty.
+```
+
+### Task 20 (14-12 session, Task 2) - `java task20.NetflixMain` (menu choices fed: 1 x4, 5, 2, 2, 3, 4, 5, 6)
+
+```
+1. Add Customer
+2. Search Customer
+3. Update Customer
+4. Delete Customer
+5. Show All Customer
+6. Exit
+
+Enter your choice: Enter customer name: Enter plan: Enter subscription:
+Customer added:
+Customer name : Rohan Kulkarni
+Plan          : Mobile
+Subscription  : 149.0
+
+Enter your choice: Enter customer name: Enter plan: Enter subscription:
+Customer added:
+Customer name : Sneha Patil
+Plan          : Basic
+Subscription  : 199.0
+
+Enter your choice: Enter customer name: Enter plan: Enter subscription:
+Customer added:
+Customer name : Amit Joshi
+Plan          : Standard
+Subscription  : 499.0
+
+Enter your choice: Enter customer name: Enter plan: Enter subscription:
+Customer added:
+Customer name : Priya Deshmukh
+Plan          : Premium
+Subscription  : 649.0
+
+Enter your choice: All customers, sorted by subscription high to low:
+
+Customer 1:
+Customer name : Priya Deshmukh
+Plan          : Premium
+Subscription  : 649.0
+
+Customer 2:
+Customer name : Amit Joshi
+Plan          : Standard
+Subscription  : 499.0
+
+Customer 3:
+Customer name : Sneha Patil
+Plan          : Basic
+Subscription  : 199.0
+
+Customer 4:
+Customer name : Rohan Kulkarni
+Plan          : Mobile
+Subscription  : 149.0
+
+Enter your choice: Enter customer name to search: Customer found:
+Customer name : Amit Joshi
+Plan          : Standard
+Subscription  : 499.0
+
+Enter your choice: Enter customer name to search: Customer not found: Karan Shinde
+
+Enter your choice: Enter customer name to update: Current details:
+Customer name : Sneha Patil
+Plan          : Basic
+Subscription  : 199.0
+
+Enter customer name: Enter plan: Enter subscription:
+Customer updated:
+Customer name : Sneha Patil
+Plan          : Standard
+Subscription  : 549.0
+
+Enter your choice: Enter customer name to delete: Customer deleted: Rohan Kulkarni
+
+Enter your choice: All customers, sorted by subscription high to low:
+
+Customer 1:
+Customer name : Priya Deshmukh
+Plan          : Premium
+Subscription  : 649.0
+
+Customer 2:
+Customer name : Sneha Patil
+Plan          : Standard
+Subscription  : 549.0
+
+Customer 3:
+Customer name : Amit Joshi
+Plan          : Standard
+Subscription  : 499.0
+
+Enter your choice: Bye.
+```
+
+### Task 21 (14-12 session, Task 3) - `java task21.Task21Main` (input typed: 5 numbers - 4, 5, 6, 7, 0)
+
+```
+Array 1: created with the non-parameterized constructor
+Enter how many numbers: Enter number 1: Enter number 2: Enter number 3: Enter number 4: Enter number 5:
+Array 1 before reverse:
+Numbers: 4 5 6 7 0
+
+Array 1 after reverse:
+Numbers: 0 7 6 5 4
+
+Array 2: created with the parameterized constructor
+Array 2 before reverse:
+Numbers: 4 5 6 7 0 1 2 3
+
+Array 2 after reverse:
+Numbers: 3 2 1 0 7 6 5 4
+
+Array 3: empty array before reverse:
+Numbers: none
+
+Array 3: empty array after reverse:
+Numbers: none
+```
+
+### Task 22 (14-12 session, Task 4) - `java task22.Task22Main` (input typed: 2 x 2 matrix A = 1, 2, 3, 4 and 2 x 2 matrix B = 5, 6, 7, 8)
+
+```
+Matrices 1: created with the non-parameterized constructor
+Enter rows of matrix A: Enter columns of matrix A: Enter A[0][0]: Enter A[0][1]: Enter A[1][0]: Enter A[1][1]: Enter rows of matrix B: Enter columns of matrix B: Enter B[0][0]: Enter B[0][1]: Enter B[1][0]: Enter B[1][1]:
+Matrices 1 details:
+Matrix A:
+1 2
+3 4
+
+Matrix B:
+5 6
+7 8
+
+Product A x B:
+19 22
+43 50
+
+Matrices 2: created with the parameterized constructor
+Matrices 2 details:
+Matrix A:
+1 2 3
+4 5 6
+
+Matrix B:
+7 8
+9 10
+11 12
+
+Product A x B:
+58 64
+139 154
+
+Matrices 3: sizes that do not match
+Matrix A:
+1 2 3
+4 5 6
+
+Matrix B:
+7 8
+9 10
+
+These matrices cannot be multiplied: both matrices must be non-empty and columns of A must equal rows of B.
+
+Matrices 4: empty matrices
+These matrices cannot be multiplied: both matrices must be non-empty and columns of A must equal rows of B.
 ```
