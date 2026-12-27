@@ -1,43 +1,34 @@
 # Kiran Academy - Java Class Tasks (4, 5, 6)
 
-## Folders and files
+## Packages and files
 
-| Task | Folder | Files |
-|------|--------|-------|
-| 4. Print the count of objects created of a class | `Task4` | `Counter.java`, `CounterMain.java` |
-| 5. Class `Car` with encapsulation and both constructors | `Task5` | `Car.java`, `CarMain.java` |
-| 6. Class `Book` with encapsulation and both constructors | `Task6` | `Book.java`, `BookMain.java` |
+| Task | Package / folder | Files |
+|------|------------------|-------|
+| 4. Print the count of objects created of a class | `task4` | `Counter.java`, `Task4Main.java` |
+| 5. Class `Car` with encapsulation and both constructors | `task5` | `Car.java`, `Task5Main.java` |
+| 6. Class `Book` with encapsulation and both constructors | `task6` | `Book.java`, `Task6Main.java` |
 
-Task 4 keeps a `static int count` in `Counter`. The constructor adds 1 every time
-an object is created, so the class always knows how many objects exist.
-
-Task 5 and Task 6 follow the same pattern: private properties, a
-non-parameterized constructor, a parameterized constructor, getters/setters,
-an `accept()` method that reads the values from the keyboard, and a `show()`
-method that prints them.
+Each task is its own package. `Counter`, `Car` and `Book` hold the fields, the
+non-parameterized and the parameterized constructor, the getters and setters,
+the static object counter (Task 4), and the `accept(Scanner)` and `show()`
+methods, so all the work is in the class. The `...Main` class only creates the
+Scanner, creates the object, calls its methods and closes the Scanner.
 
 ## How to compile and run
 
-Each folder is a separate program. From the repository root:
+From the repository root:
 
 ```
-javac Task4/*.java && java Task4.CounterMain
+javac task4/*.java && java task4.Task4Main
+javac task5/*.java && java task5.Task5Main
+javac task6/*.java && java task6.Task6Main
 ```
 
-`CounterMain` and the other main classes are in the default package, so use:
-
-```
-cd Task4
-javac *.java
-java CounterMain
-```
-
-Do the same in `Task5` (`java CarMain`) and `Task6` (`java BookMain`).
-`CarMain` and `BookMain` ask for input, so type the values and press Enter.
+`Task5Main` and `Task6Main` ask for input, so type the values and press Enter.
 
 ## Output
 
-### Task 4 - `java CounterMain`
+### Task 4 - `java task4.Task4Main`
 
 ```
 Before creating any object:
@@ -52,7 +43,7 @@ Objects created so far: 3
 Count read with getCount() = 3
 ```
 
-### Task 5 - `java CarMain` (input typed: Hyundai Creta / Red / 1200000)
+### Task 5 - `java task5.Task5Main` (input typed: Hyundai Creta / Red / 1200000)
 
 ```
 Car 1: created with the non-parameterized constructor
@@ -76,7 +67,7 @@ Car price : 825000.0
 Reading one property with a getter: color = White
 ```
 
-### Task 6 - `java BookMain` (input typed: Effective Java / Joshua Bloch / 3500)
+### Task 6 - `java task6.Task6Main` (input typed: Effective Java / Joshua Bloch / 3500)
 
 ```
 Book 1: created with the non-parameterized constructor

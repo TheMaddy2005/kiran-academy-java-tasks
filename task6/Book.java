@@ -1,3 +1,5 @@
+package task6;
+
 import java.util.Scanner;
 
 public class Book {
@@ -46,22 +48,28 @@ public class Book {
         }
     }
 
-    public void accept() {
-        Scanner sc = new Scanner(System.in);
-
+    public void accept(Scanner sc) {
         System.out.print("Enter book title: ");
-        title = sc.nextLine();
-
+        setTitle(sc.nextLine());
         System.out.print("Enter book author: ");
-        author = sc.nextLine();
-
+        setAuthor(sc.nextLine());
         System.out.print("Enter book price: ");
-        price = sc.nextDouble();
+        setPrice(sc.nextDouble());
+        System.out.println();
+    }
+
+    public void showHeading(String heading) {
+        System.out.println(heading);
     }
 
     public void show() {
         System.out.println("Book title  : " + title);
         System.out.println("Book author : " + author);
         System.out.println("Book price  : " + price);
+        System.out.println();
+    }
+
+    public void showAuthor(String heading) {
+        System.out.println(heading + "author = " + author);
     }
 }

@@ -1,3 +1,5 @@
+package task5;
+
 import java.util.Scanner;
 
 public class Car {
@@ -46,22 +48,28 @@ public class Car {
         }
     }
 
-    public void accept() {
-        Scanner sc = new Scanner(System.in);
-
+    public void accept(Scanner sc) {
         System.out.print("Enter car name: ");
-        carName = sc.nextLine();
-
+        setCarName(sc.nextLine());
         System.out.print("Enter car color: ");
-        color = sc.nextLine();
-
+        setColor(sc.nextLine());
         System.out.print("Enter car price: ");
-        price = sc.nextDouble();
+        setPrice(sc.nextDouble());
+        System.out.println();
+    }
+
+    public void showHeading(String heading) {
+        System.out.println(heading);
     }
 
     public void show() {
         System.out.println("Car name  : " + carName);
         System.out.println("Car color : " + color);
         System.out.println("Car price : " + price);
+        System.out.println();
+    }
+
+    public void showColor(String heading) {
+        System.out.println(heading + "color = " + color);
     }
 }
