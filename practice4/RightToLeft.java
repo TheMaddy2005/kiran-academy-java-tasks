@@ -1,6 +1,7 @@
 package practice4;
 
 import java.util.Scanner;
+import practice3.ArrayPrint;
 
 public class RightToLeft {
 
@@ -39,13 +40,7 @@ public class RightToLeft {
 
     public void show() {
         System.out.print("Numbers: ");
-        if (numbers == null || numbers.length == 0) {
-            System.out.print("none");
-        } else {
-            for (int i = 0; i < numbers.length; i++) {
-                System.out.print(numbers[i] + " ");
-            }
-        }
+        ArrayPrint.printValues(numbers, false);
         System.out.println();
         System.out.println();
     }
@@ -53,13 +48,7 @@ public class RightToLeft {
     public void showRightToLeft(String heading) {
         System.out.println(heading);
         System.out.print("Array: ");
-        if (numbers == null || numbers.length == 0) {
-            System.out.print("none");
-        } else {
-            for (int i = numbers.length - 1; i >= 0; i--) {
-                System.out.print(numbers[i] + " ");
-            }
-        }
+        ArrayPrint.printValues(numbers, true);
         System.out.println();
         System.out.println();
     }

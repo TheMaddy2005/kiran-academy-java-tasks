@@ -38,14 +38,14 @@ public class ReverseString {
     }
 
     public String reverseText() {
-        String reversed = "";
+        StringBuilder reversed = new StringBuilder();
         if (text == null) {
-            return reversed;
+            return "";
         }
         for (int i = text.length() - 1; i >= 0; i--) {
-            reversed = reversed + text.charAt(i);
+            reversed.append(text.charAt(i));
         }
-        return reversed;
+        return reversed.toString();
     }
 
     public void showReverse(String heading) {

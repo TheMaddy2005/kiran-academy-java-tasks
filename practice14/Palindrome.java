@@ -74,9 +74,9 @@ public class Palindrome {
     }
 
     private String cleanText() {
-        String cleaned = "";
+        StringBuilder cleaned = new StringBuilder();
         if (text == null) {
-            return cleaned;
+            return "";
         }
         for (int i = 0; i < text.length(); i++) {
             char ch = text.charAt(i);
@@ -86,9 +86,9 @@ public class Palindrome {
             boolean isLetter = ch >= 'a' && ch <= 'z';
             boolean isDigit = ch >= '0' && ch <= '9';
             if (isLetter || isDigit) {
-                cleaned = cleaned + ch;
+                cleaned.append(ch);
             }
         }
-        return cleaned;
+        return cleaned.toString();
     }
 }
